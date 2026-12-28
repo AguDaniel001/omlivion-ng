@@ -1,3 +1,4 @@
+
 # Omlivion — Website
 
 The Omlivion website: a conversion-focused site for **Omlivion**, a Nigerian digital agency based in Enugu. Built with Next.js 16 (App Router, Turbopack), React 19, Tailwind CSS v4 and GSAP.
@@ -33,10 +34,10 @@ npm run typecheck
 
 The contact form posts to `/api/contact`, which sends email through [Resend](https://resend.com). Create `.env.local` (not committed) with:
 
-| Variable | Required | Purpose |
-| --- | --- | --- |
-| `RESEND_API_KEY` | Yes | Resend API key. Without it `/api/contact` returns 500 "Email service is not configured." |
-| `CONTACT_EMAIL` | No | Inbox for project enquiries. Defaults to `hello@omlivion.com`. |
+| Variable           | Required | Purpose                                                                                    |
+| ------------------ | -------- | ------------------------------------------------------------------------------------------ |
+| `RESEND_API_KEY` | Yes      | Resend API key. Without it `/api/contact` returns 500 "Email service is not configured." |
+| `CONTACT_EMAIL`  | No       | Inbox for project enquiries. Defaults to `hello@omlivion.com`.                           |
 
 Sending is hardcoded from `Omlivion <hello@omlivion.com>`; the visitor gets a confirmation email after the internal notification succeeds.
 
@@ -57,15 +58,15 @@ The canonical URL, Open Graph base URL and sitemap use `https://ng.omlivion.com`
 
 ## Routes
 
-| Route | Source | Notes |
-| --- | --- | --- |
-| `/` | `app/page.tsx` → `components/legacy-home-sections.tsx` | Client-rendered home page: Hero, Brands, Selected Work, Quote (`#about`), What We Do (`#services`), Free Audit offer, Process (`#process`), Testimonials (`#testimonials`), Contact (`#contact`). |
-| `/work/[slug]` | `app/work/[slug]/page.tsx` | Static case studies from `Legacy/content/work` (`wavetradeacademy`, `bitana`, `vorelpay`, `luminess`). |
-| `/audit` | `app/audit/page.tsx` | Free online presence audit page; embeds a Tally form (`tally.so/r/4ajEZo`). |
-| `/privacy` | `app/privacy/page.tsx` | Privacy policy. |
-| `/api/contact` | `app/api/contact/route.ts` | POST handler: validates fields, ignores honeypot `website` submissions, sends internal notification + visitor confirmation via Resend using templates in `Legacy/lib/email-templates`. |
-| `/sitemap.xml` | `app/sitemap.ts` | Home, `/privacy`, `/audit` and every `/work/[slug]`. |
-| 404 | `app/not-found.tsx` | Custom not-found page. |
+| Route            | Source                                                      | Notes                                                                                                                                                                                                       |
+| ---------------- | ----------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `/`            | `app/page.tsx` → `components/legacy-home-sections.tsx` | Client-rendered home page: Hero, Brands, Selected Work, Quote (`#about`), What We Do (`#services`), Free Audit offer, Process (`#process`), Testimonials (`#testimonials`), Contact (`#contact`). |
+| `/work/[slug]` | `app/work/[slug]/page.tsx`                                | Static case studies from `Legacy/content/work` (`wavetradeacademy`, `bitana`, `vorelpay`, `luminess`).                                                                                            |
+| `/audit`       | `app/audit/page.tsx`                                      | Free online presence audit page; embeds a Tally form (`tally.so/r/4ajEZo`).                                                                                                                               |
+| `/privacy`     | `app/privacy/page.tsx`                                    | Privacy policy.                                                                                                                                                                                             |
+| `/api/contact` | `app/api/contact/route.ts`                                | POST handler: validates fields, ignores honeypot `website` submissions, sends internal notification + visitor confirmation via Resend using templates in `Legacy/lib/email-templates`.                  |
+| `/sitemap.xml` | `app/sitemap.ts`                                          | Home, `/privacy`, `/audit` and every `/work/[slug]`.                                                                                                                                                  |
+| 404              | `app/not-found.tsx`                                       | Custom not-found page.                                                                                                                                                                                      |
 
 Globally mounted in `app/layout.tsx`: `SiteNav` (top-level port of the legacy header with scroll theme detection and full-screen overlay menu), the legacy `Footer`, a floating WhatsApp button (`components/whatsapp-fab.tsx`), skip link, local fonts (Neue Plak + Montserrat) and JSON-LD (`ProfessionalService`, `WebSite`, `FAQPage`). Metadata, Open Graph/Twitter tags, icons and web manifest are also defined there.
 
@@ -140,4 +141,4 @@ public/                  Images, logos, fonts, lottie files, og-home.png, icons,
 - **Content duplication:** `lib/content.ts` and `Legacy/content/registry` both define contact details and links.
 - **Legacy dependencies:** `contentlayer`, `next-contentlayer` and MDX are only referenced by archived `Legacy/pages` / `Legacy/contentlayer.config.ts`, not by the active app.
 - **Environment:** `.env.example` documents the variables; configure `RESEND_API_KEY` before relying on the contact form.
-"# omlivion-ng" 
+  "# omlivion-ng"
