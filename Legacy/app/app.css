@@ -1,0 +1,119 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+.navbar {
+  /* mix-blend-mode: difference; */
+}
+
+
+.smooth-transition {
+   transition: all 0.3s ease-in-out;
+ }
+
+.section-w-padding {
+  padding: 0 clamp(16px, 6vw, 96px);
+}
+
+.section-h-padding {
+  padding-top: clamp(5rem, 10vw, 124px);
+  padding-bottom: clamp(4rem, 10vw, 124px);
+}
+
+.da-container {
+  @apply w-full max-w-[1200px] mx-auto;
+}
+
+.da-section-wrapper {
+  @apply flex justify-center w-full;
+}
+
+.da-flex-center {
+  @apply flex justify-center items-center;
+}
+
+/* Inputs */
+input:-webkit-autofill,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:hover,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:focus,
+select:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px transparent inset !important;
+  box-shadow: 0 0 0 1000px transparent inset !important;
+
+  -webkit-text-fill-color: var(--color-grey-600) !important;
+  caret-color: var(--color-grey-600);
+
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Hide native scrollbar on desktop */
+@media (min-width: 768px) {
+  html, body {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none;  /* IE and Edge */
+  }
+
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    display: none; /* Chrome, Safari and Opera */
+  }
+}
+
+/* Scrollbar (preserved as second option) */
+html.use-custom-scrollbar::-webkit-scrollbar,
+body.use-custom-scrollbar::-webkit-scrollbar,
+.da-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+html.use-custom-scrollbar::-webkit-scrollbar-track,
+body.use-custom-scrollbar::-webkit-scrollbar-track,
+.da-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+html.use-custom-scrollbar::-webkit-scrollbar-thumb,
+body.use-custom-scrollbar::-webkit-scrollbar-thumb,
+.da-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 9999px;
+}
+
+html.use-custom-scrollbar::-webkit-scrollbar-thumb:hover,
+body.use-custom-scrollbar::-webkit-scrollbar-thumb:hover,
+.da-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(255, 255, 255, 0.6);
+}
+
+/* Firefox (preserved as second option) */
+html.use-custom-scrollbar,
+body.use-custom-scrollbar,
+.da-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(45, 114, 88, 0.3) transparent;
+}
+.rf {
+  background-color: #eeeeee;
+}
+/* Hide footer and page indicator on 404 / not found page */
+body.is-404-page footer,
+body.is-404-page aside {
+  display: none !important;
+}
+
+/* Reduce size of list markers (bullet/disc and numbers) */
+ul.list-disc::marker,
+ol.list-decimal::marker {
+  font-size: 0.6em; /* adjust as needed (0.6 = 60% of text size) */
+  vertical-align: middle;
+}
+
+/* Slightly indented lists to keep alignment after reducing marker */
+ul.list-disc,
+ol.list-decimal {
+  padding-left: 1.25rem; /* adjust if needed */
+}

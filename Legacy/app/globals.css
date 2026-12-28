@@ -1,0 +1,196 @@
+@import "tailwindcss";
+
+html {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── FONTS ────────────────────────────────────────────── */
+
+/* Neue Plak and Montserrat are now handled via next/font in _app.page.tsx */
+
+:root {
+  /* ─── CORE COLORS ─────────────────────────────────────── */
+  --color-white: #ffffff;
+
+  /* ─── PRIMARY PALETTE ─────────────────────────────────── */
+  --color-primary-black-1: #1f1e1d;
+  --color-primary-black-2: #111111;
+  --color-primary-black-3: #171615;
+  --color-primary-gray: #f9f9f9;
+  --color-primary-white: #ffffff;
+  --color-primary-brand: #7C6EF6;
+  /* --color-primary-brand: #6D5DFC; */
+
+  /* ─── SUB PALETTE ─────────────────────────────────────── */
+  --color-sub-black-2: #2b2a2c;
+  --color-sub-black-5: #393837;
+
+  --color-sub-gray-1: #464646;
+  --color-sub-gray-2: #5b5b5a;
+  --color-sub-gray-3: #9c9c9c;
+  --color-sub-gray-4: #ffffff16;
+
+  --color-sub-white-1: #f2f2f2;
+
+  /* ─── SEMANTIC TEXT COLORS ────────────────────────────── */
+  --color-text-primary: var(--color-primary-black-2);
+  --color-text-secondary: var(--color-primary-black-3);
+  --color-text-tertiary: var(--color-sub-gray-1);
+  --color-text-muted: var(--color-sub-gray-3);
+  --color-text-inverse: var(--color-primary-white);
+  --color-text-brand: var(--color-primary-brand);
+
+  /* ─── SEMANTIC BACKGROUNDS ────────────────────────────── */
+  --color-bg-canvas: var(--color-primary-gray);
+  --color-bg-surface: var(--color-primary-white);
+  --color-bg-grey: var(--color-sub-white-1);
+
+  --color-bg-dark: var(--color-primary-black-1);
+  --color-bg-dark-secondary: var(--color-sub-black-2);
+  --color-bg-dark-tertiary: var(--color-primary-black-3);
+  --color-bg-accent: var(--color-primary-brand);
+  --color-bg-on-light: var(--color-sub-white-1);
+
+  /* ─── SEMANTIC BRAND COLORS ───────────────────────────── */
+  --color-primary: var(--color-primary-brand);
+  --color-primary-hover: var(--color-primary-black-3);
+  --color-primary-foreground: var(--color-primary-white);
+
+  /* ─── BORDER & UI COLORS ──────────────────────────────── */
+  --color-border: var(--color-sub-white-1);
+  --color-border-dark: var(--color-sub-black-5);
+
+  --color-muted: var(--color-text-secondary);
+
+  --color-dark: var(--color-bg-dark);
+  --color-on-dark: var(--color-bg-dark-secondary);
+
+  /* ─── SHADOWS ─────────────────────────────────────────── */
+  --color-shadow-subtle: rgba(0, 0, 0, 0.05);
+}
+
+/* ─── DARK THEME SCOPE ────────────────────────────────────
+ * Semantics invert so generic tokens (text-primary, bg-canvas, etc.)
+ * resolve to light-on-dark automatically inside data-theme="dark".
+ * No manual color="white" or bg-dark overrides needed.
+ * ────────────────────────────────────────────────────────── */
+[data-theme="dark"] {
+  --color-text-primary: var(--color-primary-white);
+  --color-text-secondary: var(--color-sub-white-1);
+  --color-text-tertiary: var(--color-sub-gray-3);
+  --color-text-muted: var(--color-sub-gray-1);
+  --color-text-inverse: var(--color-primary-black-2);
+
+  --color-bg-canvas: var(--color-primary-black-1);
+  --color-bg-grey: var(--color-sub-gray-4);
+  --color-bg-surface: var(--color-primary-black-2);
+  --color-bg-on-light: var(--color-primary-black-3);
+
+  --color-border: var(--color-sub-black-5);
+  --color-border-dark: var(--color-sub-gray-2);
+
+  --color-foreground: var(--color-primary-white);
+  --color-muted: var(--color-sub-white-1);
+
+  --color-primary-hover: var(--color-primary-white);
+}
+
+@theme {
+  /* ─── TEXT COLORS ─────────────────────────────────────── */
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-tertiary: var(--color-text-tertiary);
+  --color-text-muted: var(--color-text-muted);
+  --color-text-inverse: var(--color-text-inverse);
+  --color-text-brand: var(--color-text-brand);
+
+  /* ─── BACKGROUNDS ─────────────────────────────────────── */
+  --color-bg-canvas: var(--color-bg-canvas);
+  --color-bg-surface: var(--color-bg-surface);
+  --color-bg-grey: var(--color-sub-white-1);
+
+  --color-bg-dark: var(--color-bg-dark);
+  --color-bg-dark-secondary: var(--color-bg-dark-secondary);
+  --color-bg-dark-tertiary: var(--color-bg-dark-tertiary);
+  --color-bg-on-light: var(--color-bg-on-light);
+
+  --color-bg-brand: var(--color-bg-accent);
+  --color-bg-accent: var(--color-bg-accent);
+
+  /* ─── PRIMARY / BRAND ────────────────────────────────── */
+  --color-primary: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-primary-foreground: var(--color-primary-foreground);
+
+  /* ─── NEUTRAL / MUTED ────────────────────────────────── */
+  --color-foreground: var(--color-foreground);
+  --color-muted: var(--color-muted);
+
+  --color-sub-gray-1: var(--color-sub-gray-1);
+  --color-sub-gray-2: var(--color-sub-gray-2);
+  --color-sub-gray-3: var(--color-sub-gray-3);
+
+  /* ─── BORDERS ────────────────────────────────────────── */
+  --color-border: var(--color-border);
+  --color-border-dark: var(--color-border-dark);
+
+  /* ─── DARK UI ────────────────────────────────────────── */
+  --color-dark: var(--color-dark);
+  --color-on-dark: var(--color-on-dark);
+
+  /* ─── TYPOGRAPHY ─────────────────────────────────────── */
+  --font-sans: var(--font-neueplak), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: monospace;
+  --font-montserrat: var(--font-montserrat);
+  --font-neueplak: var(--font-neueplak);
+
+
+  /* ─── SHADOWS ────────────────────────────────────────── */
+  --shadow-subtle: var(--color-shadow-subtle);
+
+  /* ─── LETTER SPACING ─────────────────────────────────── */
+  --tracking-mega-wide: 0.65em;
+
+  /* ─── FLUID SPACING TOKENS ────────────────────────────── */
+  --spacing-space-1: clamp(0.5rem, 0.43rem + 0.28vw, 0.688rem);
+  --spacing-space-2: clamp(0.75rem, 0.64rem + 0.47vw, 1.063rem);
+  --spacing-space-3: clamp(1rem, 0.82rem + 0.75vw, 1.5rem);
+  --spacing-space-4: clamp(1.5rem, 1.22rem + 1.2vw, 2.3rem);
+  --spacing-space-5: clamp(2rem, 1.58rem + 1.78vw, 3.188rem);
+  --spacing-space-6: clamp(3rem, 2.29rem + 3.01vw, 5rem);
+
+  /* ─── SECTION SPACING TOKENS ──────────────────────────── */
+  --spacing-section-sm: clamp(3rem, 2rem + 2vw, 5rem);
+  --spacing-section-md: clamp(4rem, 3rem + 3vw, 7rem);
+  --spacing-section-lg: clamp(6rem, 4rem + 4vw, 10rem);
+  --spacing-section-xl: clamp(8rem, 6rem + 5vw, 14rem);
+
+  /* ─── CONTAINER SPACING TOKENS ────────────────────────── */
+  --spacing-container-padding: clamp(1rem, 2vw, 4rem);
+}
+
+.navbar {
+  /* mix-blend-mode: difference; */
+}
+
+body {
+    font-family: var(--font-neueplak);
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 36px;
+    letter-spacing: .03em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+}
+
+/* ─── LAYOUT PRIMITIVES ─────────────────────────────────── */
+.flow > * + * {
+  margin-top: var(--flow-space, var(--spacing-space-3));
+}

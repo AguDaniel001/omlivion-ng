@@ -1,0 +1,752 @@
+====================================================================
+OMLIVION — WEBSITE COPY
+All main pages, section by section.
+====================================================================
+
+--------------------------------------------------------------------
+PAGE: HOME  (/)
+--------------------------------------------------------------------
+
+SECTION: Hero
+  overline:     We are omlivion
+  headline:     A digital agency focused on web.
+  body:         We are a creative team of designers, developers, and
+                strategists crafting refined websites for brands that
+                expect exceptional results.
+  button:       Get to know us (→ /about)
+
+SECTION: Featured Work
+  headline:     Featured Work
+  body:         Explore some of our latest website projects.
+  cards:
+    - Wave Trade — Corporate Website
+    - Bitana — Corporate Website
+    - Vorelpay — Corporate Website
+    - Luminess — Corporate Website
+  button:       View more projects (→ /work)
+
+SECTION: Quote
+  overline:     A Digital Agency
+  body:         We are a web design and development company, building
+                websites that drive traffic, engagement, and conversion
+                for industry-leading brands and startups in Africa.
+
+SECTION: What We Do
+  overline:     WHAT WE DO
+  headline (mobile): What we do
+  body (mobile):     What we know and do best
+  items:
+    - Websites:  We build impactful experiences through great UX,
+                 design, and development.
+    - Creative:  Crafting unique brand identities and visual stories
+                 that capture attention.
+    - Strategy:  Driving growth through data-backed positioning,
+                 market research, and insights.
+  button:       View our services (→ /services)
+
+SECTION: Latest Insight
+  headline:     Latest Insight
+  body:         Our thoughts and perspectives on digital.
+  cards (top 4 blog posts):
+    - What Separates B2B Sites That Grow Pipeline From Sites That Just
+      Look Expensive — Web & Digital Design
+    - How to Work With a Digital Agency Without Losing Control of Your
+      Brand — Web & Digital Design
+    - Intent-Based Conversion Design for B2B Websites That Leak Demand
+      — SEO & Digital Marketing
+    - How to Launch a SaaS Marketing Site Sales Teams Actually Trust
+      — Web & Digital Design
+  button:       View more insights (→ /blog)
+
+--------------------------------------------------------------------
+PAGE: ABOUT  (/about)
+--------------------------------------------------------------------
+
+SECTION: Page Hero
+  overline:     who we are
+  headline:     A passionate team, rooted in digital.
+  description:  Building great things in the heart of Africa.
+
+SECTION: Full-bleed Image
+  (no copy — image only)
+
+SECTION: CTA (light)
+  overline:     A DIGITAL AGENCY
+  headline:     Building great websites for industry-leading brands.
+  button:       Our Work (→ /work)
+
+SECTION: Culture
+  headline:     Our culture, values, and beliefs.
+  items:
+    - Forward-Thinking:  We pride ourselves on pushing the boundaries
+                of digital design and development. We combine relevant
+                trends and best practices to build platforms with
+                longevity.
+    - Constant Growth:  Our team is composed of ambitious creatives and
+                strategists; each member is dedicated to perfecting
+                their craft and taking brands to the next level.
+    - Well-Deserved Benefits:  Medical, dental, and vision coverage.
+                Paid vacation, sick days, and a 401(k) plan. Sweeping
+                views in the heart of Downtown San Jose. Dim sum and
+                boba runs. Our team deserves it all.
+    - Detail-Oriented:  We sweat the small stuff, because we believe
+                that the details make the design. A time-tested and
+                true platform values quality over quantity.
+    - Great Character:  More than skill, drive, or experience, great
+                work is rooted in character; hiring the right people
+                and investing in personal development is essential to
+                our growth.
+    - Self-Starting:  Having an entrepreneurial mindset ensures that
+                every member of our team proudly takes ownership of
+                each project, from concept to execution.
+    - Stay Humble:  We stand up for what we believe in, but never let
+                ego get in the way. The key to growth is to embrace
+                feedback and from team members and clients.
+    - Work Hard, Play Hard:  Sometimes the late nights, early mornings,
+                and long design sprints call for strong drinks with
+                good company. We value hard work and celebrate
+                accordingly.
+
+SECTION: CTA (dark)
+  overline:     A DIGITAL AGENCY
+  headline:     Making great things in the heart of Silicon Valley.
+  (no button)
+
+SECTION: Testimonials
+  headline:     Making each of our clients happy, one project at a time.
+  testimonials:
+    - "Omlivion took us from a blank canvas to a complete educational
+      platform. They shaped our brand identity, designed a site that
+      genuinely teaches and converts, and made enrollment effortless
+      for our students. The result speaks for itself."
+      — Daniel Chukwuebuka, CEO, WaveTrade Academy
+    - "An unbelievable team with incredible talent. I would recommend
+      Omlivion to anyone looking for a highly creative digital agency."
+      — Lynda Chinwe, CEO, Rich-Smile Surprises
+    - "Great team, easy to work with, timely support, exceptional
+      results."
+      — Henry Ikenna, CEO, AIVC Global
+
+SECTION: CTA (brand)
+  overline:     We are omlivion
+  headline:     Let's work together to build something great.
+  button:       Say Hello (→ /contact)
+
+--------------------------------------------------------------------
+PAGE: SERVICES  (/services)
+--------------------------------------------------------------------
+
+SECTION: Page Hero
+  overline:     What we do
+  headline:     Driving brands forward online.
+  description:  A digital-first approach to strategy and creative.
+
+SECTION: Full-bleed Image
+  (no copy — image only)
+
+SECTION: Service List
+  headline:     Elevating your brand at every touchpoint.
+  services:
+    - Website Design
+    - Responsive Web Design
+    - UI/UX Design
+    - Website Development
+    - Corporate Identity
+    - Insights & Analytics
+    - Motion Graphics
+    - Research & Discovery
+    - SEO Services
+    - Content Strategy
+
+SECTION: Brands
+  headline:     Some friends we've made in the process.
+  brands:       AIVC Global, Bitana, Luminess, Richsmile Surprises,
+                Swita, Vorelpay, Wave Trade Academy
+
+SECTION: Process (Split Scroll)
+  headline:     Design-driven. Strategy-led.
+  steps:
+    - 01 Discover:  Our goal is to fully understand each client's
+                business and the environment in which it operates. We
+                look to completely understand the target audience and
+                how they will interact with the digital products we
+                deliver.
+    - 02 Strategize:  Our planning process turns research into a clear
+                set of action items to meet business goals. We take
+                this information to build the blueprint to drive more
+                traffic and convert web visitors into web leads.
+    - 03 Execute:  With a clear blueprint in hand, we shift into
+                production. We design immersive digital experiences and
+                back them with clean, scalable code to ensure peak
+                performance across all devices.
+    - 04 Launch:  During the Implementation, our job is to translate
+                creative into a full program that goes live.
+                Implementation often includes an array of services,
+                which can include design, development and search
+                marketing.
+    - 05 Evolve:  Last but not least, our task is to use scientific
+                metrics to track and analyze campaign performance. This
+                helps us easily identify what worked and what did not,
+                we then initiate new strategies to maximize your
+                business goals.
+
+SECTION: Partnership
+  headline:     Here's how we can partner together
+  items:
+    - Project-Based:  For one-time needs that require a more agile
+                approach — we work with your team on projects that have
+                a clearly defined brief, budget, and timeline.
+    - Agency of Record:  An ideal fit for companies that have ongoing
+                design needs — we work with you to build out the
+                deliverables needed to drive your marketing efforts.
+
+SECTION: CTA
+  overline:     Work with us
+  headline:     Let's work together to build something great.
+  button:       Say Hello (→ /contact)
+
+--------------------------------------------------------------------
+PAGE: SERVICE — WEBSITE DESIGN  (/website-design)
+--------------------------------------------------------------------
+
+SECTION: Service Hero
+  overline:     Services
+  headline:     Website Design
+  subheadline:  We design high-end marketing websites for ambitious
+                brands.
+  description:  Our dedicated team of graphic designers and digital
+                designers hone in on your brand vision to develop an
+                impactful visual language for your online presence.
+
+SECTION: Service Content
+  body:         We align our web design agency with industry-leading
+                global brands and forward-thinking startups to design
+                great digital experiences on the web. Our purpose is to
+                create impactful marketing websites, with web designs
+                optimized to drive traffic, engagement, and conversion
+                for businesses across various industries. With a
+                design-driven, strategy-led approach, our creative team
+                hones in on your brand vision in order to guide the
+                overall look and feel of your website.
+                In the design execution phase of a website project, our
+                goal is to leverage elevated visuals with clear purpose
+                and intent. We do this by developing an improved user
+                flow and navigation system, followed by a round of
+                visual explorations in order to determine a clear design
+                direction. We ensure that your redesigned website
+                translates seamlessly across desktop, tablet, and mobile
+                devices by creating a flexible visual language.
+  deliverables: Moodboards, Site Architecture, Wireframes, Visual
+                Concepts, User Interface, User Experience
+  related:      UI/UX Design (/ui-ux-design), Responsive Web Design
+                (/responsive-web-design), Website Development
+                (/website-development)
+  button:       Let's Talk (→ /contact)
+
+SECTION: Recent Work
+  headline:     Recent Work
+  cards:
+    - Luminess — Corporate Website
+    - Bitana — Corporate Website
+
+SECTION: CTA
+  overline:     Work with us
+  headline:     Let's work together to build something great.
+  button:       Say Hello (→ /contact)
+
+--------------------------------------------------------------------
+PAGE: SERVICE — UI/UX DESIGN  (/ui-ux-design)
+--------------------------------------------------------------------
+
+SECTION: Service Hero
+  overline:     Services
+  headline:     UI/UX Design
+  subheadline:  We design intuitive digital products that users love.
+  description:  Our user-centric design process ensures that every
+                interaction is meaningful, efficient, and aligned with
+                your business goals.
+
+SECTION: Service Content
+  body:         Great design is invisible—it just works. We combine deep
+                user research with aesthetic excellence to create
+                interfaces that are as beautiful as they are functional.
+                We focus on the entire user journey, identifying friction
+                points and creating seamless transitions that keep users
+                engaged. From wireframing and prototyping to final
+                high-fidelity design, we prioritize clarity,
+                accessibility, and delight in every digital touchpoint.
+  deliverables: User Research, Wireframing, Interactive Prototyping,
+                Visual Interface Design, User Journey Mapping, Design
+                Systems
+  related:      Website Design (/website-design), Responsive Web Design
+                (/responsive-web-design), Research & Discovery
+                (/research-discovery)
+  button:       Let's Talk (→ /contact)
+
+SECTION: Recent Work
+  headline:     Recent Work
+  cards:
+    - Bitana — Corporate Website
+    - Vorelpay — Corporate Website
+
+SECTION: CTA
+  overline:     Work with us
+  headline:     Let's work together to build something great.
+  button:       Say Hello (→ /contact)
+
+--------------------------------------------------------------------
+PAGE: SERVICE — RESPONSIVE WEB DESIGN  (/responsive-web-design)
+--------------------------------------------------------------------
+
+SECTION: Service Hero
+  overline:     Services
+  headline:     Responsive Web Design
+  subheadline:  We design seamless experiences for every screen size.
+  description:  Our mobile-first approach ensures that your brand looks
+                and performs beautifully on desktops, tablets, and
+                smartphones alike.
+
+SECTION: Service Content
+  body:         In a multi-device world, your website needs to be as
+                flexible as your audience. We design with a fluid-first
+                mindset, ensuring that layout, typography, and
+                interactive elements adapt perfectly to any viewport.
+                We focus on performance and usability, ensuring that
+                high-end design doesn't come at the cost of speed or
+                accessibility. Every pixel is considered, from the
+                largest retina display to the smallest mobile screen,
+                providing a consistent and engaging brand experience
+                everywhere.
+  deliverables: Mobile-First Design, Fluid Grid Layouts, Adaptive UI
+                Components, Cross-Browser Testing, Performance
+                Optimization, Touch-Friendly UX
+  related:      UI/UX Design (/ui-ux-design), Website Development
+                (/website-development), Website Design (/website-design)
+  button:       Let's Talk (→ /contact)
+
+SECTION: Recent Work
+  headline:     Recent Work
+  cards:
+    - Vorelpay — Corporate Website
+    - Wave Trade — Corporate Website
+
+SECTION: CTA
+  overline:     Work with us
+  headline:     Let's work together to build something great.
+  button:       Say Hello (→ /contact)
+
+--------------------------------------------------------------------
+PAGE: SERVICE — WEBSITE DEVELOPMENT  (/website-development)
+--------------------------------------------------------------------
+
+SECTION: Service Hero
+  overline:     Services
+  headline:     Website Development
+  subheadline:  We build high-performance digital foundations for your
+                brand.
+  description:  Our development team brings designs to life through
+                clean code, scalable architecture, and cutting-edge
+                technology.
+
+SECTION: Service Content
+  body:         A great design needs a robust engine. We specialize in
+                building modern, fast, and secure websites that provide
+                a rock-solid foundation for your brand's digital
+                presence.
+                We leverage the latest frameworks and platforms to ensure
+                that your site is not only visually stunning but also
+                technically superior. From custom CMS integrations to
+                advanced interactive features, we focus on code quality,
+                performance, and long-term maintainability.
+  deliverables: Front-end Development, Back-end Integration, Custom CMS,
+                API Development, Performance Optimization, Security
+                Hardening
+  related:      Responsive Web Design (/responsive-web-design), SEO
+                Services (/seo-services), Insights & Analytics
+                (/insights-analytics)
+  button:       Let's Talk (→ /contact)
+
+SECTION: Recent Work
+  headline:     Recent Work
+  cards:
+    - Luminess — Corporate Website
+    - Wave Trade — Corporate Website
+
+SECTION: CTA
+  overline:     Work with us
+  headline:     Let's work together to build something great.
+  button:       Say Hello (→ /contact)
+
+--------------------------------------------------------------------
+PAGE: SERVICE — CORPORATE IDENTITY  (/corporate-identity)
+--------------------------------------------------------------------
+
+SECTION: Service Hero
+  overline:     Services
+  headline:     Corporate Identity
+  subheadline:  We create elevated visual identities that are built to
+                scale with growth.
+  description:  We provide solutions that distinguish you from your
+                competitors and impress stakeholders.
+
+SECTION: Service Content
+  body:         Your company's visual identity plays a key role in how
+                customers, partners, investors, and the public perceive
+                your brand. Our creative team works with you to develop
+                an impactful, recognizable logo, identity system, and
+                messaging system, with the flexibility to scale as your
+                company grows. A relevant, visually-engaging corporate
+                identity is essential to acquiring new customers.
+                Additionally, it is considered to be one of the deciding
+                factors for many stakeholders.
+                Following the initial kickoff & research phase of the
+                project, we work as an extension of your marketing team
+                to develop a brand look and feel that aligns with your
+                core messaging and overall company vision. We help you
+                identify visual inspiration from a variety of sources in
+                order to create a fresh, modern, and ownable corporate
+                identity.
+  deliverables: Logo & Identity, Brand Guidelines, Business System,
+                Collateral, Print & Packaging, Visual Identity
+  related:      Website Design (/website-design), Motion Graphics
+                (/motion-graphics), Research & Discovery
+                (/research-discovery)
+  button:       Let's Talk (→ /contact)
+
+SECTION: Recent Work
+  headline:     Recent Work
+  cards:
+    - Luminess — Corporate Website
+    - Bitana — Corporate Website
+
+SECTION: CTA
+  overline:     Work with us
+  headline:     Let's work together to build something great.
+  button:       Say Hello (→ /contact)
+
+--------------------------------------------------------------------
+PAGE: SERVICE — INSIGHTS & ANALYTICS  (/insights-analytics)
+--------------------------------------------------------------------
+
+SECTION: Service Hero
+  overline:     Services
+  headline:     Insights & Analytics
+  subheadline:  We turn data into actionable business intelligence.
+  description:  Our analytics team helps you track, measure, and
+                optimize your digital presence for maximum impact.
+
+SECTION: Service Content
+  body:         In today's digital landscape, data is your most valuable
+                asset. We help you unlock its potential by implementing
+                comprehensive tracking solutions and creating custom
+                dashboards that provide real-time insights into your
+                audience's behavior.
+                Our approach combines technical precision with strategic
+                thinking. We don't just report numbers; we tell the story
+                behind them, identifying opportunities for growth and
+                providing clear recommendations for optimization across
+                all your digital channels.
+  deliverables: Analytics Setup, Custom Dashboards, Conversion Tracking,
+                User Behavior Analysis, Performance Reporting, SEO
+                Insights
+  related:      SEO Services (/seo-services), Content Strategy
+                (/content-strategy), UI/UX Design (/ui-ux-design)
+  button:       Let's Talk (→ /contact)
+
+SECTION: Recent Work
+  headline:     Recent Work
+  cards:
+    - Vorelpay — Corporate Website
+    - Wave Trade — Corporate Website
+
+SECTION: CTA
+  overline:     Work with us
+  headline:     Let's work together to build something great.
+  button:       Say Hello (→ /contact)
+
+--------------------------------------------------------------------
+PAGE: SERVICE — MOTION GRAPHICS  (/motion-graphics)
+--------------------------------------------------------------------
+
+SECTION: Service Hero
+  overline:     Services
+  headline:     Motion Graphics
+  subheadline:  We bring your brand to life through dynamic visual
+                storytelling.
+  description:  Our motion design team creates engaging animations that
+                capture attention and communicate complex ideas simply.
+
+SECTION: Service Content
+  body:         Motion has the power to transform a static brand into a
+                living experience. We specialize in creating high-end
+                motion graphics that range from subtle UI animations to
+                full-scale brand films and product explainers.
+                Our process is highly collaborative, ensuring that every
+                frame aligns with your brand's aesthetic and core
+                messaging. We focus on timing, rhythm, and visual impact
+                to create content that not only looks stunning but also
+                drives engagement and memorability.
+  deliverables: Brand Animation, Product Explainers, UI/UX Animation,
+                Social Media Content, Logo Animation, 3D Visualization
+  related:      Website Design (/website-design), Corporate Identity
+                (/corporate-identity), UI/UX Design (/ui-ux-design)
+  button:       Let's Talk (→ /contact)
+
+SECTION: Recent Work
+  headline:     Recent Work
+  cards:
+    - Luminess — Corporate Website
+    - Vorelpay — Corporate Website
+
+SECTION: CTA
+  overline:     Work with us
+  headline:     Let's work together to build something great.
+  button:       Say Hello (→ /contact)
+
+--------------------------------------------------------------------
+PAGE: SERVICE — RESEARCH & DISCOVERY  (/research-discovery)
+--------------------------------------------------------------------
+
+SECTION: Service Hero
+  overline:     Services
+  headline:     Research & Discovery
+  subheadline:  We conduct valuable research to gain a deep understanding
+                of your brand.
+  description:  Each project is design-driven, but strategy led. We
+                conduct a thorough research phase to ensure an effective
+                design approach.
+
+SECTION: Service Content
+  body:         (none on page)
+  deliverables: Brand Immersion, Market Research, Consumer Insights,
+                Stakeholder Insights, Competitive Analysis, Trends & Best
+                Practices
+  related:      Insights & Analytics (/insights-analytics), Corporate
+                Identity (/corporate-identity), UI/UX Design
+                (/ui-ux-design)
+  button:       Let's Talk (→ /contact)
+
+SECTION: Recent Work
+  headline:     Recent Work
+  cards:
+    - Bitana — Corporate Website
+    - Wave Trade — Corporate Website
+
+SECTION: CTA
+  overline:     Work with us
+  headline:     Let's work together to build something great.
+  button:       Say Hello (→ /contact)
+
+--------------------------------------------------------------------
+PAGE: SERVICE — SEO SERVICES  (/seo-services)
+--------------------------------------------------------------------
+
+SECTION: Service Hero
+  overline:     Services
+  headline:     SEO Services
+  subheadline:  We increase your visibility where it matters most.
+  description:  Our strategic approach to SEO combines technical
+                excellence with content relevance to drive organic growth
+                and high-quality traffic.
+
+SECTION: Service Content
+  body:         SEO is no longer just about keywords; it's about
+                providing the best possible answer to your audience's
+                questions. We take a holistic view of search, optimizing
+                everything from site architecture and technical
+                performance to content authority and user experience.
+                We stay ahead of search engine algorithms, ensuring that
+                your brand remains visible and competitive in a
+                constantly changing landscape. Our focus is on
+                sustainable, long-term growth that translates into
+                measurable business value and increased brand authority.
+  deliverables: Technical SEO Audit, Keyword Research, On-Page
+                Optimization, Content Strategy, Backlink Analysis, Local
+                SEO
+  related:      Insights & Analytics (/insights-analytics), Content
+                Strategy (/content-strategy), Website Development
+                (/website-development)
+  button:       Let's Talk (→ /contact)
+
+SECTION: Recent Work
+  headline:     Recent Work
+  cards:
+    - Luminess — Corporate Website
+    - Wave Trade — Corporate Website
+
+SECTION: CTA
+  overline:     Work with us
+  headline:     Let's work together to build something great.
+  button:       Say Hello (→ /contact)
+
+--------------------------------------------------------------------
+PAGE: SERVICE — CONTENT STRATEGY  (/content-strategy)
+--------------------------------------------------------------------
+
+SECTION: Service Hero
+  overline:     Services
+  headline:     Content Strategy
+  subheadline:  The user journey is at the core of our design strategy
+                and execution.
+  description:  Unify and supercharge your integrated marketing efforts
+                with a refined content strategy.
+
+SECTION: Service Content
+  body:         Content refers to all the text, photos, and videos that
+                live on your company's website. Your content ultimately
+                communicates who you are, what you do, and your purpose
+                as a business. Because of this, the actual pieces of
+                content that your users digest have stronger influence on
+                conversion than the actual design and functionality of
+                your website. Impactful content allows for effective
+                product storytelling, brand storytelling, and an improved
+                path to purchase.
+                To ensure that your website is optimized for engagement
+                and conversion, our creative team designs each project
+                with your content strategy in mind. Prior to our design
+                process, we analyze your current website as well as the
+                content that lives on it in order to identify solutions
+                to better communicate your products, services, or
+                purpose.
+  deliverables: Content Architecture, User Journey, User Experience,
+                Brand Storytelling, Product Storytelling, Content Audit
+  related:      Insights & Analytics (/insights-analytics), Motion
+                Graphics (/motion-graphics), Research & Discovery
+                (/research-discovery)
+  button:       Let's Talk (→ /contact)
+
+SECTION: Recent Work
+  headline:     Recent Work
+  cards:
+    - Bitana — Corporate Website
+    - Vorelpay — Corporate Website
+
+SECTION: CTA
+  overline:     Work with us
+  headline:     Let's work together to build something great.
+  button:       Say Hello (→ /contact)
+
+--------------------------------------------------------------------
+PAGE: WORK  (/work)
+--------------------------------------------------------------------
+
+SECTION: Page Hero
+  overline:     Selected Work
+  headline:     Some of our finest work.
+  description:  Solving diverse business needs through great design
+                and UX.
+
+SECTION: Work Grid
+  cards:
+    - Wave Trade — Corporate Website
+    - Bitana — Corporate Website
+    - Vorelpay — Corporate Website
+    - Luminess — Corporate Website
+
+--------------------------------------------------------------------
+PAGE: BLOG / INSIGHTS  (/blog)
+--------------------------------------------------------------------
+
+SECTION: Page Hero
+  overline:     Insights
+  headline:     Perspectives on digital and web.
+  description:  Our thoughts on creativity, digital, and branding.
+
+SECTION: Blog List
+  cards:
+    - What Separates B2B Sites That Grow Pipeline From Sites That Just
+      Look Expensive — Web & Digital Design
+    - How to Work With a Digital Agency Without Losing Control of Your
+      Brand — Web & Digital Design
+    - Intent-Based Conversion Design for B2B Websites That Leak Demand
+      — SEO & Digital Marketing
+    - How to Launch a SaaS Marketing Site Sales Teams Actually Trust
+      — Web & Digital Design
+  button:       Load more insights
+
+--------------------------------------------------------------------
+PAGE: CONTACT  (/contact)
+--------------------------------------------------------------------
+
+SECTION: Contact Form
+  headline:     Hi. Tell us about your project.
+  body:         Fill out our form below or send us an email.
+                (form fields — no visible copy)
+
+SECTION: Contact Info
+  cards:
+    - Let's Talk:   Tell us about your next project.
+                    hello@omlivion.com
+    - Say Hello:    Drop us a line or give us a call.
+                    hello@omlivion.com
+    - Our Office:   77 Chime Avenue, Mr Biggs Busstop
+                    New Haven, Enugu
+                    +234 913 387 1179
+
+--------------------------------------------------------------------
+PAGE: LEGAL  (/legal)
+--------------------------------------------------------------------
+
+SECTION: Page Hero
+  overline:     Legal
+  headline:     Transparent, plain-language policies.
+  description:  Company information, terms of use, privacy, cookies,
+                and intellectual property.
+
+SECTION: Legal Document
+  sidebar label:    On this page
+  title:            Legal
+  meta:             Last Updated: August 12, 2026 | 9 min read
+  sections:
+    - Company Information
+    - Cookies & Local Storage
+    - Legal Contact
+    - Terms of Use
+    - Third-Party Services & Links
+    - Intellectual Property
+    - Privacy Policy
+
+--------------------------------------------------------------------
+PAGE: 404 — NOT FOUND
+--------------------------------------------------------------------
+
+SECTION: 404
+  overline:     We're sorry
+  headline:     404
+  body:         We couldn't find the page you're looking for.
+  buttons:      Go back | Home
+  microcopy:    Auto-routing back in {countdown}s (Hold)
+                / Autopilot paused. Click to resume.
+
+====================================================================
+GLOBAL ELEMENTS
+====================================================================
+
+NAVBAR
+  button:       let's talk (→ /contact)
+  hamburger:    Toggle menu
+
+NAV OVERLAY (Menu)
+  label:        Menu
+  links:        Work (/work), Services (/services), About (/about),
+                Insights (/blog), Contact (/contact)
+  contact:      hello@omlivion.com, +234 913 387 1179
+  address:      77 Chime Avenue, Mr Biggs Busstop, New Haven, Enugu
+  socials:      X, Instagram, LinkedIn, Facebook
+
+FOOTER
+  tagline:      Making great things in the heart of Africa.
+  heading:      Get in touch
+  email:        hello@omlivion.com
+  phone:        +234 913 387 1179
+  heading:      explore
+  links:        Work, Services, About, Insights, Contact
+  address:      77 Chime Avenue, Mr Biggs Busstop, New Haven, Enugu
+  socials:      X, Instagram, LinkedIn, Facebook
+  copyright:    © {year} Omlivion All rights reserved • Legal
+
+CONTACT DETAILS (used in nav overlay)
+  email:        hello@omlivion.com
+  phone:        +234 913 387 1179
+  address:      77 Chime Avenue, Mr Biggs Busstop, New Haven, Enugu
+  socials:      X, Instagram, LinkedIn, Facebook

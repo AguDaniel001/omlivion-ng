@@ -1,0 +1,15 @@
+We've Received Your Inquiry
+
+Hi {{name}},
+
+Thank you for reaching out to Omlivion.
+
+We've received your inquiry and are reviewing the details. A member of our team will get back to you as soon as possible, typically within 1 business day.
+
+If your project includes additional requirements, documents, or examples, feel free to reply directly to this email.
+
+We appreciate your interest and look forward to learning more about your project.
+
+Best regards,
+
+Omlivion Team

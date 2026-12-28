@@ -1,0 +1,437 @@
+====================================================================
+OMLIVION — SEO META TAGS AUDIT
+Every page, its metadata source, and final rendered tags.
+====================================================================
+
+--------------------------------------------------------------------
+GLOBAL DEFAULTS  (app/layout.tsx + content/registry/metadata.ts)
+--------------------------------------------------------------------
+
+metadataBase:      https://omlivion.com
+Title template:    "%s | Omlivion"   (applied unless useTemplate=false)
+Default title:     Omlivion
+Default desc:      Creative branding, website design, and digital
+                   experiences for modern businesses.
+Default keywords:  branding, website design, digital agency, UI/UX
+                   design, next-gen B2B, creative agency
+Default ogImage:   /og-home.png
+siteName:          Omlivion
+locale:            en_US
+twitterHandle:     @omlivion
+theme-color:       #0f0f0f
+robots:            index, follow
+
+Every page also renders (via DaMetadata):
+  <link rel="canonical">
+  meta robots = index, follow
+  favicon / favicon.ico?v=1, apple-touch-icon.png?v=1, manifest
+  Open Graph: og:type, og:url, og:site_name, og:locale, og:title,
+              og:description, og:image (1200x630), og:image:alt
+  Twitter:    card=summary_large_image, site/creator=@omlivion,
+              twitter:title, twitter:description, twitter:image
+  Structured Data: Organization + WebSite (all pages)
+                   Article (blog posts only)
+                   BreadcrumbList (any non-home path)
+  theme-color #0f0f0f
+
+--------------------------------------------------------------------
+HOME  (/)   —  pages/index.page.tsx, pageKey="home"
+--------------------------------------------------------------------
+
+Source (registry):
+  title:       Omlivion | Branding, Websites & Digital Experiences
+  description: Omlivion creates memorable brands, modern websites, and
+               digital experiences that help businesses grow online.
+  keywords:    branding agency, website design, digital experiences,
+               business growth, omlivion
+  ogImage:     /og-home.png
+  canonical:   /
+  useTemplate: false
+
+Final rendered:
+  <title>      Omlivion | Branding, Websites & Digital Experiences
+  canonical:   https://omlivion.com/
+
+--------------------------------------------------------------------
+SERVICES  (/services)   —  pages/services.page.tsx, pageKey="services"
+--------------------------------------------------------------------
+
+Source (registry):
+  title:       Web Design, Branding & Digital Services
+  description: Website design, development, brand identity, UI/UX, SEO,
+               content strategy, and more. Omlivion is a digital agency
+               building modern business websites that drive results.
+  keywords:    brand identity, website development, UI/UX design, SEO
+               services, motion graphics
+  canonical:   /services
+  useTemplate: true
+
+Final rendered:
+  <title>      Web Design, Branding & Digital Services | Omlivion
+  canonical:   https://omlivion.com/services
+  og:image:    /og-home.png (default fallback)
+
+--------------------------------------------------------------------
+WORK  (/work)   —  pages/work.page.tsx, pageKey="work"
+--------------------------------------------------------------------
+
+Source (registry):
+  title:       Web Design & Branding Portfolio
+  description: Explore Omlivion's portfolio of website design and
+               branding projects for B2B, SaaS, fintech, and modern
+               business brands.
+  keywords:    design portfolio, web design cases, branding examples,
+               digital projects
+  canonical:   /work
+  useTemplate: true
+
+Final rendered:
+  <title>      Web Design & Branding Portfolio | Omlivion
+  canonical:   https://omlivion.com/work
+  og:image:    /og-home.png (default fallback)
+
+--------------------------------------------------------------------
+ABOUT  (/about)   —  pages/about.page.tsx, pageKey="about"
+--------------------------------------------------------------------
+
+Source (registry):
+  title:       About Omlivion — Digital Agency for Modern Brands
+  description: Omlivion is a digital agency in Enugu, Nigeria designing
+               and building modern websites, brands, and digital
+               experiences for ambitious businesses.
+  keywords:    about omlivion, digital team, creative agency africa
+  canonical:   /about
+  useTemplate: false  (title self-contained, no template suffix)
+
+Final rendered:
+  <title>      About Omlivion — Digital Agency for Modern Brands
+  canonical:   https://omlivion.com/about
+  og:image:    /og-home.png (default fallback)
+
+--------------------------------------------------------------------
+CONTACT  (/contact)   —  pages/contact.page.tsx, pageKey="contact"
+--------------------------------------------------------------------
+
+Source (registry):
+  title:       Contact a Web Design & Branding Agency
+  description: Tell us about your website design, website development,
+               or brand identity project. Contact the Omlivion team to
+               get started.
+  keywords:    contact digital agency, hire designers, website project
+               inquiry
+  canonical:   /contact
+  useTemplate: true
+
+Final rendered:
+  <title>      Contact a Web Design & Branding Agency | Omlivion
+  canonical:   https://omlivion.com/contact
+  og:image:    /og-home.png (default fallback)
+
+--------------------------------------------------------------------
+BLOG / INSIGHTS  (/blog)   —  pages/blog.page.tsx, pageKey="blog"
+--------------------------------------------------------------------
+
+Source (registry):
+  title:       Web Design & Digital Strategy Insights
+  description: Expert insights on B2B website design, conversion, SaaS
+               websites, website performance, and digital strategy from
+               Omlivion.
+  keywords:    design blog, tech insights, branding articles, omlivion
+               blog
+  canonical:   /blog
+  useTemplate: true
+
+Final rendered:
+  <title>      Web Design & Digital Strategy Insights | Omlivion
+  canonical:   https://omlivion.com/blog
+  og:image:    /og-home.png (default fallback)
+
+--------------------------------------------------------------------
+LEGAL  (/legal)   —  pages/legal.page.tsx, pageKey="legal"
+--------------------------------------------------------------------
+
+Source (registry):
+  title:       Legal
+  description: Company information, terms of use, privacy policy,
+               cookies, and intellectual property for Omlivion.
+  keywords:    omlivion legal, terms of use, privacy policy, cookies
+               policy
+  canonical:   /legal
+  useTemplate: true
+  noindex:     true   (meta robots = "noindex, follow" + googlebot)
+
+Final rendered:
+  <title>      Legal | Omlivion
+  canonical:   https://omlivion.com/legal
+  robots:      noindex, follow  (both meta robots and googlebot)
+  og:image:    /og-home.png (default fallback)
+  NOTE: /legal is excluded from the sitemap (noindex).
+
+--------------------------------------------------------------------
+SERVICE PAGES  (/{slug})   —  pages/[slug].page.tsx, serviceKey=slug
+Sources: content/registry/metadata.ts (services) + content/services/*
+Titles use template; canonical falls back to current URL.
+--------------------------------------------------------------------
+
+/website-design
+  title:        Website Design Services
+  description:  High-end website design for ambitious brands and B2B
+                businesses. Omlivion designs marketing websites that
+                attract traffic and convert visitors into customers.
+  keywords:     marketing websites, high-end web design, brand website
+
+/ui-ux-design
+  title:        UI/UX Design Services
+  description:  User-focused UI/UX design that makes every interaction
+                clear and intuitive. Omlivion designs digital products
+                people enjoy using.
+  keywords:     UI design, UX design, user experience, digital product
+                design
+
+/responsive-web-design
+  title:        Responsive Web Design Services
+  description:  Mobile-first responsive web design that keeps your brand
+                sharp on every screen. Omlivion builds sites that work
+                beautifully on desktop, tablet, and mobile.
+  keywords:     responsive design, mobile friendly website, adaptive
+                web design
+
+/website-development
+  title:        Website Development Services
+  description:  High-performance website development with clean code,
+                scalable architecture, and modern technology. Omlivion
+                builds dependable digital foundations for your brand.
+  keywords:     web development, frontend development, performance
+                optimization
+
+/corporate-identity
+  title:        Brand Identity Design Services
+  description:  Distinctive brand identity and corporate identity design
+                built to grow with your business. Omlivion creates brand
+                systems that build trust and set you apart.
+  keywords:     corporate identity, brand identity, logo design, brand
+                guidelines
+
+/insights-analytics
+  title:        Analytics & Insights Services
+  description:  Data-driven web analytics, custom dashboards, and
+                conversion tracking. Omlivion turns your data into
+                useful business intelligence and actionable insights.
+  keywords:     data analytics, user insights, business intelligence
+
+/motion-graphics
+  title:        Motion Graphics Services
+  description:  Motion graphics, brand animation, and product explainers
+                that bring your brand to life. Omlivion creates engaging
+                animation that communicates clearly.
+  keywords:     motion design, 2D animation, brand motion
+
+/research-discovery
+  title:        Research & Discovery Services
+  description:  Strategic research and discovery that builds a stronger
+                foundation for your digital project. Omlivion researches
+                your brand, audience, and market before designing.
+  keywords:     market research, product discovery, digital strategy
+
+/seo-services
+  title:        SEO Services
+  description:  Strategic SEO services combining technical SEO, on-page
+                optimization, and content relevance to drive sustainable
+                organic growth and quality traffic.
+  keywords:     search engine optimization, organic growth, SEO
+                strategy
+
+/content-strategy
+  title:        Content Strategy Services
+  description:  Content strategy that shapes how people understand your
+                brand. Omlivion builds content architectures that
+                improve storytelling and drive conversion.
+  keywords:     content planning, content marketing, digital
+                storytelling
+
+  NOTE: All 10 service pages share the default og:image (/og-home.png).
+        Canonical = live URL. All 10 are included in /sitemap.xml.
+
+--------------------------------------------------------------------
+WORK DETAIL PAGES  (/work/{slug})   —  pages/work/[slug].page.tsx
+--------------------------------------------------------------------
+
+Title is generated at runtime:
+  metaTitle = `${hero.headline} Website Design Case Study | Omlivion`
+  useTemplate = false  (title rendered exactly as-is)
+
+Description = workData.hero.description
+Canonical   = https://omlivion.com/work/{slug}
+type        = article
+
+/wave-trade-academy — Wave Trade Academy Case Study | B2C, Web Design,
+  Trading Education
+  description:  "An engaging educational platform for Wave Trade
+                 Academy, a trading education company empowering
+                 aspiring traders with professional knowledge."
+
+/bitana — Bitana Case Study | B2B, Web Design, Blockchain Technology
+  description:  "A forward-thinking corporate website for Bitana, a
+                 blockchain technology company pioneering the future of
+                 decentralized finance."
+
+/vorelpay — Vorelpay Case Study | B2B, Web Design, Fintech Company
+  description:  "A cutting-edge corporate platform built for Vorelpay,
+                 a fintech company redefining digital payment
+                 solutions."
+
+/luminess — Luminess Case Study | B2C, Web Design, Beauty & Lifestyle
+  Brand
+  description:  "A sophisticated corporate website designed for
+                 Luminess, a premium beauty and lifestyle brand seeking
+                 to elevate its digital presence."
+
+--------------------------------------------------------------------
+BLOG POST PAGES  (/blog/{slug})   —  pages/blog/[slug].page.tsx
+--------------------------------------------------------------------
+
+title       = blog.title        (template applied -> "... | Omlivion")
+description = blog.description
+ogImage     = blog.coverImage
+canonical   = https://omlivion.com/blog/{slug}
+type        = article
+author      = Omlivion
+Article structured data: headline, datePublished, dateModified,
+                         author (Person), image, url.
+
+/b2b-sites-that-grow-pipeline-vs-just-expensive
+  title:        What Separates B2B Sites That Grow Pipeline From Sites
+                That Just Look Expensive | Omlivion
+  description:  A practical guide to building B2B websites that
+                accelerate growth. Covering buyer-first architecture,
+                proof systems, conversion design, performance
+                standards, and post-launch optimization loops used by
+                modern brands.
+  category:     Web & Digital Design
+  date:         2024-05-22
+
+/working-with-digital-agency-without-losing-brand-control
+  title:        How to Work With a Digital Agency Without Losing
+                Control of Your Brand | Omlivion
+  description:  Learn how to structure a digital agency partnership
+                that protects brand quality, speeds delivery, and
+                produces measurable growth. Practical frameworks for
+                kickoff, communication, quality standards, and
+                long-term collaboration from Omlivion.
+  category:     Web & Digital Design
+
+/intent-based-conversion-design-b2b-websites
+  title:        Intent-Based Conversion Design for B2B Websites That
+                Leak Demand | Omlivion
+  description:  Learn how to redesign B2B conversion paths around
+                visitor intent. Practical frameworks for segmentation,
+                content, trust, CTAs, page speed, measurement, and CRO
+                experiments that improve qualified pipeline.
+  category:     SEO & Digital Marketing
+
+/launching-saas-marketing-site-sales-teams-trust
+  title:        How to Launch a SaaS Marketing Site Sales Teams
+                Actually Trust | Omlivion
+  description:  A field-tested playbook for launching SaaS websites
+                that convert. Positioning, page strategy, messaging by
+                funnel stage, design systems, performance, CMS, SEO,
+                and post-launch optimization for B2B and product-led
+                brands.
+  category:     Web & Digital Design
+
+--------------------------------------------------------------------
+404 PAGE   —  app/not-found.tsx
+--------------------------------------------------------------------
+
+  title:        404 - Page Not Found | Omlivion
+  description:  The page you're looking for doesn't exist. Let's get
+                you back on track.
+
+--------------------------------------------------------------------
+STRUCTURED DATA  (schema.org)
+--------------------------------------------------------------------
+
+Organization (all pages):
+  @type: Organization
+  name:  Omlivion
+  url:   https://omlivion.com
+  logo:  https://omlivion.com/assets/images/logo/omlivion-logo-light.png
+  sameAs: X, Instagram, LinkedIn, Facebook
+
+WebSite (all pages):
+  @type: WebSite
+  name:  Omlivion
+  url:   https://omlivion.com
+
+Article (blog posts only):
+  @type: Article + headline, description, datePublished,
+         dateModified, author (Person), image, url
+
+BreadcrumbList (any path deeper than "/"):
+  Home -> page segments (slugs split and capitalized)
+
+--------------------------------------------------------------------
+SITEMAP  (/sitemap.xml)   —  pages/sitemap.xml.page.tsx (dynamic, SSR)
+--------------------------------------------------------------------
+
+Generated server-side from configs. Entries:
+
+Static:
+  /, /services, /work, /about, /contact, /blog   (no priority/changefreq)
+
+Service detail pages (all 10):
+  /website-design, /ui-ux-design, /responsive-web-design,
+  /website-development, /corporate-identity, /insights-analytics,
+  /motion-graphics, /research-discovery, /seo-services,
+  /content-strategy
+
+Work detail pages (all 4):
+  /work/wave-trade-academy, /work/bitana, /work/vorelpay, /work/luminess
+
+Blog posts (all 4), with lastmod = post date.
+
+/legal is EXCLUDED (noindex page). No priority/changefreq attributes
+anywhere (Google deprecated); only <lastmod> on blog posts.
+
+--------------------------------------------------------------------
+ROBOTS.TXT  (/robots.txt)   —  public/robots.txt
+--------------------------------------------------------------------
+
+  User-agent: *
+  Allow: /
+
+  Sitemap: https://omlivion.com/sitemap.xml
+
+--------------------------------------------------------------------
+FAVICON / WEB MANIFEST
+--------------------------------------------------------------------
+
+  public/favicon.ico, favicon-16x16.png, favicon-32x32.png,
+  apple-touch-icon.png, android-chrome-192x192.png,
+  android-chrome-512x512.png, site.webmanifest
+  Manifest: name "Omlivion", theme #0f0f0f, bg #ffffff,
+            display standalone, start_url /
+
+--------------------------------------------------------------------
+AUDIT NOTES / OBSERVATIONS
+--------------------------------------------------------------------
+
+1. All service pages fall back to the single home og:image
+   (/og-home.png); consider per-service OG images for richer shares.
+   (User chose to SKIP creating OG images for now.)
+2. Service and work detail pages are now included in /sitemap.xml.
+3. Blog post titles exceed the ~60 char guideline (blog title +
+   " | Omlivion" template pushes them long). Meta description lengths
+   are within 140-160 chars.
+4. Docs (content/seo/GeneralMetadata.md) corrected to reference the
+   actual OG assets (og-home.png, etc.).
+5. Work detail metaTitle simplified to:
+   `${hero.headline} Website Design Case Study | Omlivion`.
+6. Organization "sameAs" Facebook URL in DaMetadata now matches
+   LINK_REGISTRY socials.facebook (id=61592261738525).
+7. Homepage is the only page with useTemplate=false and its own
+   ogImage; all other pages reuse the home OG image.
+8. Legal page is noindex (robots + googlebot = "noindex, follow") and
+   excluded from the sitemap.
+9. Robots default is "index, follow" on all pages via DaMetadata;
+   brand consistently "Omlivion" across schema, manifest, and titles.
