@@ -8,9 +8,9 @@ export const motionGraphicsConfig: ServiceConfig = {
     description: "Our motion design team creates engaging animation that captures attention and makes complex ideas easier to understand."
   },
   content: {
-    mainContent: `Motion graphics is the craft of bringing a brand to life through movement — using animation to capture attention, explain ideas, and make a message memorable. It is for brands that are competing for attention in feeds and on websites, or that sell products or services that are genuinely easier to understand in motion than in a static image. The problem it solves is flatness: a static brand gets scrolled past, while motion stops the eye and communicates complexity quickly.
+    mainContent: `Motion graphics is the craft of bringing a brand to life through movement - using animation to capture attention, explain ideas, and make a message memorable. It is for brands that are competing for attention in feeds and on websites, or that sell products or services that are genuinely easier to understand in motion than in a static image. The problem it solves is flatness: a static brand gets scrolled past, while motion stops the eye and communicates complexity quickly.
 
-Our process stays collaborative from the first frame. We start by understanding your visual style and the core message, then develop the animation around both — never motion for its own sake. We pay close attention to timing, rhythm, and visual impact so the final piece looks strong, communicates clearly, and stays memorable long after people have watched it.
+Our process stays collaborative from the first frame. We start by understanding your visual style and the core message, then develop the animation around both - never motion for its own sake. We pay close attention to timing, rhythm, and visual impact so the final piece looks strong, communicates clearly, and stays memorable long after people have watched it.
 
 The deliverables range across the whole spectrum of motion: brand animation, product explainers, UI and UX animation, logo animation, social media content, and 3D visualization. Whatever the format, every frame is aligned to your brand so the work feels like part of your identity rather than a one-off.
 

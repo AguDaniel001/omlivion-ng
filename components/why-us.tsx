@@ -82,7 +82,7 @@ export default function WhyUs() {
             <p className="why__cities">
               <strong>Based in Enugu, working nationwide.</strong> We partner
               with businesses in {site.cities.slice(0, 6).join(", ")} and
-              beyond — mostly over WhatsApp, calls and video.
+              beyond - mostly over WhatsApp, calls and video.
             </p>
           </Reveal>
         </div>

@@ -1,5 +1,5 @@
 
-# Omlivion — Website
+# Omlivion - Website
 
 The Omlivion website: a conversion-focused site for **Omlivion**, a Nigerian digital agency based in Enugu. Built with Next.js 16 (App Router, Turbopack), React 19, Tailwind CSS v4 and GSAP.
 
@@ -126,7 +126,7 @@ public/                  Images, logos, fonts, lottie files, og-home.png, icons,
 
 - **Home page sections:** copy is mostly hard-coded in each section under `Legacy/components/sections/main/…`. Brand logos live in `BrandSection.tsx`; selected work in `Legacy/components/sections/main/work/WorkGrid.tsx`.
 - **Case studies:** titles, text blocks, media and display names are in `Legacy/content/work/*.ts` (registered in `index.ts`); fonts/palettes/screenshots are served from `public/assets/images/work/`.
-- **Shared links / phone / email / address:** `Legacy/content/registry/links.ts` for legacy links, and `lib/content.ts` for layout, SEO, JSON-LD, privacy, WhatsApp and sitemap data. The two overlap and can drift — update both where relevant.
+- **Shared links / phone / email / address:** `Legacy/content/registry/links.ts` for legacy links, and `lib/content.ts` for layout, SEO, JSON-LD, privacy, WhatsApp and sitemap data. The two overlap and can drift - update both where relevant.
 - **Services shown in "What we do":** `services` in `lib/content.ts`.
 - **Contact form:** UI in `Legacy/components/sections/main/contact/ContactForm.tsx` (drafts saved to `localStorage`), sending to `app/api/contact/route.ts`; email HTML in `Legacy/lib/email-templates/`.
 - **Footer and overlay menu links:** `Legacy/components/sections/footer/Footer.tsx` and `components/nav-overlay.tsx`.

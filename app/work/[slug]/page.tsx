@@ -79,14 +79,14 @@ export default async function WorkCaseStudyPage({ params }: WorkPageProps) {
         imageName={workData.content.wideImages[0]}
         alt={workData.hero.headline}
       />
-      <WorkVideoSection videoSrc={workData.content.videos[0]} />
+      <WorkVideoSection videoSrc={workData.content.videos?.[0]} />
       <Section padding="none" container="default" data-theme="light">
         <WorkTextBlock
           title={workData.content.textBlocks[0].title}
           description={workData.content.textBlocks[0].description}
         />
       </Section>
-      <WorkVideoSection videoSrc={workData.content.videos[1]} />
+      <WorkVideoSection videoSrc={workData.content.videos?.[1]} />
       <WorkDesktopGrid
         title={workData.content.textBlocks[1].title}
         description={workData.content.textBlocks[1].description}

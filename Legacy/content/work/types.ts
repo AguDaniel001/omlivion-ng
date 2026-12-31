@@ -25,7 +25,7 @@ export interface WorkContentConfig {
   related: RelatedProject[];
   textBlocks: [TextBlock, TextBlock, TextBlock, TextBlock, TextBlock];
   wideImages: [DaImageName, DaImageName];
-  videos: [string, string];
+  videos?: [string, string];
   twoColumnImages: [DaImageName, DaImageName];
   mobileGridImages: [DaImageName, DaImageName, DaImageName];
   decorativeImages: [DaImageName, DaImageName];

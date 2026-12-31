@@ -1,7 +1,5 @@
-import { DaImage } from "@/components/ui/image/DaImage";
 import type { DaImageName } from "@/components/ui/image/daImage.registry";
-import DaButton from "@/components/ui/buttons/DaButton";
-import DaText from "@/components/ui/typography/DaText";
+import PortfolioWorkCard from "@/components/composite/PortfolioWorkCard";
 
 export interface ProjectItem {
   id: string;
@@ -12,7 +10,32 @@ export interface ProjectItem {
   liveUrl: string;
 }
 
+
 export const WORK_PROJECTS: ProjectItem[] = [
+  {
+    id: "aivc-global",
+    title: "AIVC Global",
+    subtitle: "Agro-food & Export Website",
+    imageName: "portfolio-aivc-global-desktop",
+    imageAlt: "AIVC Global website displayed on desktop",
+    liveUrl: "https://aivc-global.vercel.app/",
+  },
+  {
+    id: "plot-pilot",
+    title: "Plot Pilot Properties",
+    subtitle: "Real Estate Website",
+    imageName: "portfolio-plot-pilot-desktop",
+    imageAlt: "Plot Pilot Properties website displayed on desktop",
+    liveUrl: "https://enuguplotpilot.vercel.app/",
+  },
+  {
+    id: "richsmile-surprises",
+    title: "Rich-Smile Surprises",
+    subtitle: "Gift Shop Website",
+    imageName: "portfolio-richsmile-surprises-desktop",
+    imageAlt: "Rich-Smile Surprises website displayed on desktop",
+    liveUrl: "https://www.richsmilesurprises.com.ng/",
+  },
   {
     id: "wavetradeacademy",
     title: "Wave Trade Academy",
@@ -63,45 +86,7 @@ export default function WorkGrid({
       className={`da-container grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-10 ${className}`}
     >
       {projects.map((project, index) => (
-        <article key={project.id} className="w-full min-w-0">
-          <div className="group relative aspect-video overflow-hidden bg-bg-grey">
-            <DaImage
-              name={project.imageName}
-              alt={project.imageAlt}
-              fill
-              priority={index === 0}
-              variant="card"
-              className="object-cover transition-transform duration-700 group-hover:scale-105"
-            />
-          </div>
-          <DaText
-            variant="subTitle"
-            tag="h3"
-            className="mt-4 md:mt-5"
-          >
-            {project.title}
-          </DaText>
-          <div className="mt-2 flex flex-row flex-nowrap items-center gap-3 md:mt-3 md:gap-5">
-            {project.liveUrl ? (
-              <DaButton
-                href={project.liveUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                variant="underline"
-                className="shrink-0 text-sm md:text-base"
-              >
-                Visit site
-              </DaButton>
-            ) : null}
-            <DaButton
-              href={`/work/${project.id}`}
-              variant="underline"
-              className="shrink-0 text-sm md:text-base"
-            >
-              Case study
-            </DaButton>
-          </div>
-        </article>
+        <PortfolioWorkCard key={project.id} project={project} index={index} />
       ))}
     </div>
   );

@@ -42,7 +42,7 @@ export default function MotionGraphic({
         if (mounted) setData(json);
       })
       .catch((err) => {
-        // silent fallback — render nothing if load fails
+        // silent fallback - render nothing if load fails
          
         console.error('MotionGraphic failed to load', src, err);
       });

@@ -90,7 +90,7 @@ export default function RecentWorkSection({
         </Stack>
 
         {/* 3. Grid Container mapping the projects */}
-        <Grid className="grid-cols-1 md:grid-cols-2 da-container md:!max-w-[1040px] 2xl:!max-w-[1200px] mb-space-6" gap="xl">
+        <Grid className="grid-cols-1 md:grid-cols-2 da-container md:!max-w-[1200px] 2xl:!max-w-[1440px] mb-space-6" gap="xl">
           {projects.map((project, index) => (
             <WorkCard 
               key={project.id}

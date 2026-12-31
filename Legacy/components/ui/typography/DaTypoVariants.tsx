@@ -11,7 +11,7 @@
  * DaTypoText.tsx    → Body, Label, Caption, Overline, Inline
  *
  * Navigation typography is intentionally excluded.
- * Nav items are layout concerns — apply titleMd / bodySm /
+ * Nav items are layout concerns - apply titleMd / bodySm /
  * labelMd directly in your nav components instead.
  *
  * Naming convention (Material / Flutter inspired)

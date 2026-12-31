@@ -9,7 +9,7 @@ export default function NotFound() {
           <p className="not-found__code">Error 404</p>
           <h1 className="legal__title">This page has gone missing.</h1>
           <p>
-            The link may be old or mistyped — but the good stuff is still on the
+            The link may be old or mistyped - but the good stuff is still on the
             home page. Let’s get you back to work that gets noticed.
           </p>
           <div className="not-found__actions">

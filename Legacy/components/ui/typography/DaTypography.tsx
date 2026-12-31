@@ -60,7 +60,7 @@ export const textStyles = {
    */
   font: {
     inherit: "",
-    sans:    "font-sans",     // Inter — default brand font
+    sans:    "font-sans",     // Inter - default brand font
     roboto:  "font-roboto",
     ancola:  "font-ancola",
     manrope: "font-manrope",
@@ -89,7 +89,7 @@ export const textStyles = {
     wide:      "tracking-wide",
     wider:     "tracking-wider",
     widest:    "tracking-widest",
-    megaWide:  "tracking-mega-wide", // 0.25em — for dramatic display text
+    megaWide:  "tracking-mega-wide", // 0.25em - for dramatic display text
   },
 
 } as const;

@@ -1,5 +1,5 @@
 ====================================================================
-OMLIVION — WEBSITE COPY
+OMLIVION - WEBSITE COPY
 All main pages, section by section.
 ====================================================================
 
@@ -17,10 +17,10 @@ SECTION: Our Work
   headline:     Featured Work
   body:         Take a look at some of the digital projects we've recently designed and built.
   cards:
-    - Wave Trade — Corporate Website
-    - Bitana — Corporate Website
-    - Vorelpay — Corporate Website
-    - Luminess — Corporate Website
+    - Wave Trade - Corporate Website
+    - Bitana - Corporate Website
+    - Vorelpay - Corporate Website
+    - Luminess - Corporate Website
   button:       View more projects (→ /work)
 
 SECTION: Quote
@@ -42,13 +42,13 @@ SECTION: Latest Insights
   body:         Ideas and perspectives on digital, design, and growth.
   cards (top 4 blog posts):
     - What Separates B2B Sites That Grow Pipeline From Sites That Just
-      Look Expensive — Web & Digital Design
+      Look Expensive - Web & Digital Design
     - How to Work With a Digital Agency Without Losing Control of Your
-      Brand — Web & Digital Design
+      Brand - Web & Digital Design
     - Intent-Based Conversion Design for B2B Websites That Leak Demand
-      — SEO & Digital Marketing
+      - SEO & Digital Marketing
     - How to Launch a SaaS Marketing Site Sales Teams Actually Trust
-      — Web & Digital Design
+      - Web & Digital Design
   button:       View more insights (→ /blog)
 
 --------------------------------------------------------------------
@@ -61,7 +61,7 @@ SECTION: Page Hero
   description:  Building thoughtful digital work from the heart of Africa.
 
 SECTION: Full-bleed Image
-  (no copy — image only)
+  (no copy - image only)
 
 SECTION: CTA (light)
   overline:     A DIGITAL AGENCY
@@ -92,13 +92,13 @@ SECTION: Testimonials
       platform. They shaped our brand identity, designed a site that
       genuinely teaches and converts, and made enrollment effortless
       for our students. The result speaks for itself."
-      — Daniel Chukwuebuka, CEO, WaveTrade Academy
+      - Daniel Chukwuebuka, CEO, WaveTrade Academy
     - "An unbelievable team with incredible talent. I would recommend
       Omlivion to anyone looking for a highly creative digital agency."
-      — Lynda Chinwe, CEO, Rich-Smile Surprises
+      - Lynda Chinwe, CEO, Rich-Smile Surprises
     - "Great team, easy to work with, timely support, exceptional
       results."
-      — Henry Ikenna, CEO, AIVC Global
+      - Henry Ikenna, CEO, AIVC Global
 
 SECTION: CTA (brand)
   overline:     We are omlivion
@@ -115,7 +115,7 @@ SECTION: Page Hero
   description:  A digital-first approach to strategy, design, and creative.
 
 SECTION: Full-bleed Image
-  (no copy — image only)
+  (no copy - image only)
 
 SECTION: Service List
   headline:     Strengthening your brand at every digital touchpoint.
@@ -157,7 +157,7 @@ SECTION: CTA
   button:       Say Hello (→ /contact)
 
 --------------------------------------------------------------------
-PAGE: SERVICE — WEBSITE DESIGN  (/website-design)
+PAGE: SERVICE - WEBSITE DESIGN  (/website-design)
 --------------------------------------------------------------------
 
 SECTION: Service Hero
@@ -179,8 +179,8 @@ SECTION: Service Content
 SECTION: Recent Work
   headline:     Recent Work
   cards:
-    - Luminess — Corporate Website
-    - Bitana — Corporate Website
+    - Luminess - Corporate Website
+    - Bitana - Corporate Website
 
 SECTION: CTA
   overline:     Work with us
@@ -188,7 +188,7 @@ SECTION: CTA
   button:       Say Hello (→ /contact)
 
 --------------------------------------------------------------------
-PAGE: SERVICE — UI/UX DESIGN  (/ui-ux-design)
+PAGE: SERVICE - UI/UX DESIGN  (/ui-ux-design)
 --------------------------------------------------------------------
 
 SECTION: Service Hero
@@ -210,8 +210,8 @@ SECTION: Service Content
 SECTION: Recent Work
   headline:     Recent Work
   cards:
-    - Bitana — Corporate Website
-    - Vorelpay — Corporate Website
+    - Bitana - Corporate Website
+    - Vorelpay - Corporate Website
 
 SECTION: CTA
   overline:     Work with us
@@ -219,7 +219,7 @@ SECTION: CTA
   button:       Say Hello (→ /contact)
 
 --------------------------------------------------------------------
-PAGE: SERVICE — RESPONSIVE WEB DESIGN  (/responsive-web-design)
+PAGE: SERVICE - RESPONSIVE WEB DESIGN  (/responsive-web-design)
 --------------------------------------------------------------------
 
 SECTION: Service Hero
@@ -240,8 +240,8 @@ SECTION: Service Content
 SECTION: Recent Work
   headline:     Recent Work
   cards:
-    - Vorelpay — Corporate Website
-    - Wave Trade — Corporate Website
+    - Vorelpay - Corporate Website
+    - Wave Trade - Corporate Website
 
 SECTION: CTA
   overline:     Work with us
@@ -249,7 +249,7 @@ SECTION: CTA
   button:       Say Hello (→ /contact)
 
 --------------------------------------------------------------------
-PAGE: SERVICE — WEBSITE DEVELOPMENT  (/website-development)
+PAGE: SERVICE - WEBSITE DEVELOPMENT  (/website-development)
 --------------------------------------------------------------------
 
 SECTION: Service Hero
@@ -272,8 +272,8 @@ SECTION: Service Content
 SECTION: Recent Work
   headline:     Recent Work
   cards:
-    - Luminess — Corporate Website
-    - Wave Trade — Corporate Website
+    - Luminess - Corporate Website
+    - Wave Trade - Corporate Website
 
 SECTION: CTA
   overline:     Work with us
@@ -281,7 +281,7 @@ SECTION: CTA
   button:       Say Hello (→ /contact)
 
 --------------------------------------------------------------------
-PAGE: SERVICE — CORPORATE IDENTITY  (/corporate-identity)
+PAGE: SERVICE - CORPORATE IDENTITY  (/corporate-identity)
 --------------------------------------------------------------------
 
 SECTION: Service Hero
@@ -303,8 +303,8 @@ SECTION: Service Content
 SECTION: Recent Work
   headline:     Recent Work
   cards:
-    - Luminess — Corporate Website
-    - Bitana — Corporate Website
+    - Luminess - Corporate Website
+    - Bitana - Corporate Website
 
 SECTION: CTA
   overline:     Work with us
@@ -312,7 +312,7 @@ SECTION: CTA
   button:       Say Hello (→ /contact)
 
 --------------------------------------------------------------------
-PAGE: SERVICE — INSIGHTS & ANALYTICS  (/insights-analytics)
+PAGE: SERVICE - INSIGHTS & ANALYTICS  (/insights-analytics)
 --------------------------------------------------------------------
 
 SECTION: Service Hero
@@ -333,8 +333,8 @@ SECTION: Service Content
 SECTION: Recent Work
   headline:     Recent Work
   cards:
-    - Vorelpay — Corporate Website
-    - Wave Trade — Corporate Website
+    - Vorelpay - Corporate Website
+    - Wave Trade - Corporate Website
 
 SECTION: CTA
   overline:     Work with us
@@ -342,7 +342,7 @@ SECTION: CTA
   button:       Say Hello (→ /contact)
 
 --------------------------------------------------------------------
-PAGE: SERVICE — MOTION GRAPHICS  (/motion-graphics)
+PAGE: SERVICE - MOTION GRAPHICS  (/motion-graphics)
 --------------------------------------------------------------------
 
 SECTION: Service Hero
@@ -363,8 +363,8 @@ SECTION: Service Content
 SECTION: Recent Work
   headline:     Recent Work
   cards:
-    - Luminess — Corporate Website
-    - Vorelpay — Corporate Website
+    - Luminess - Corporate Website
+    - Vorelpay - Corporate Website
 
 SECTION: CTA
   overline:     Work with us
@@ -372,7 +372,7 @@ SECTION: CTA
   button:       Say Hello (→ /contact)
 
 --------------------------------------------------------------------
-PAGE: SERVICE — RESEARCH & DISCOVERY  (/research-discovery)
+PAGE: SERVICE - RESEARCH & DISCOVERY  (/research-discovery)
 --------------------------------------------------------------------
 
 SECTION: Service Hero
@@ -394,8 +394,8 @@ SECTION: Service Content
 SECTION: Recent Work
   headline:     Recent Work
   cards:
-    - Bitana — Corporate Website
-    - Wave Trade — Corporate Website
+    - Bitana - Corporate Website
+    - Wave Trade - Corporate Website
 
 SECTION: CTA
   overline:     Work with us
@@ -403,7 +403,7 @@ SECTION: CTA
   button:       Say Hello (→ /contact)
 
 --------------------------------------------------------------------
-PAGE: SERVICE — SEO SERVICES  (/seo-services)
+PAGE: SERVICE - SEO SERVICES  (/seo-services)
 --------------------------------------------------------------------
 
 SECTION: Service Hero
@@ -425,8 +425,8 @@ SECTION: Service Content
 SECTION: Recent Work
   headline:     Recent Work
   cards:
-    - Luminess — Corporate Website
-    - Wave Trade — Corporate Website
+    - Luminess - Corporate Website
+    - Wave Trade - Corporate Website
 
 SECTION: CTA
   overline:     Work with us
@@ -434,7 +434,7 @@ SECTION: CTA
   button:       Say Hello (→ /contact)
 
 --------------------------------------------------------------------
-PAGE: SERVICE — CONTENT STRATEGY  (/content-strategy)
+PAGE: SERVICE - CONTENT STRATEGY  (/content-strategy)
 --------------------------------------------------------------------
 
 SECTION: Service Hero
@@ -455,8 +455,8 @@ SECTION: Service Content
 SECTION: Recent Work
   headline:     Recent Work
   cards:
-    - Bitana — Corporate Website
-    - Vorelpay — Corporate Website
+    - Bitana - Corporate Website
+    - Vorelpay - Corporate Website
 
 SECTION: CTA
   overline:     Work with us
@@ -474,10 +474,10 @@ SECTION: Page Hero
 
 SECTION: Work Grid
   cards:
-    - Wave Trade — Corporate Website
-    - Bitana — Corporate Website
-    - Vorelpay — Corporate Website
-    - Luminess — Corporate Website
+    - Wave Trade - Corporate Website
+    - Bitana - Corporate Website
+    - Vorelpay - Corporate Website
+    - Luminess - Corporate Website
 
 --------------------------------------------------------------------
 PAGE: BLOG / INSIGHTS  (/blog)
@@ -491,13 +491,13 @@ SECTION: Page Hero
 SECTION: Blog List
   cards:
     - What Separates B2B Sites That Grow Pipeline From Sites That Just
-      Look Expensive — Web & Digital Design
+      Look Expensive - Web & Digital Design
     - How to Work With a Digital Agency Without Losing Control of Your
-      Brand — Web & Digital Design
+      Brand - Web & Digital Design
     - Intent-Based Conversion Design for B2B Websites That Leak Demand
-      — SEO & Digital Marketing
+      - SEO & Digital Marketing
     - How to Launch a SaaS Marketing Site Sales Teams Actually Trust
-      — Web & Digital Design
+      - Web & Digital Design
   button:       Load more insights
 
 --------------------------------------------------------------------
@@ -507,7 +507,7 @@ PAGE: CONTACT  (/contact)
 SECTION: Contact Form
   headline:     Hi. Tell us about your project.
   body:         Tell us a little about your project below, or reach out to us directly by email.
-                (form fields — no visible copy)
+                (form fields - no visible copy)
 
 SECTION: Contact Info
   cards:
@@ -543,7 +543,7 @@ SECTION: Legal Document
     - Privacy Policy
 
 --------------------------------------------------------------------
-PAGE: 404 — NOT FOUND
+PAGE: 404 - NOT FOUND
 --------------------------------------------------------------------
 
 SECTION: 404

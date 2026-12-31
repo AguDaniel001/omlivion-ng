@@ -18,7 +18,7 @@ export default function SiteFooter() {
       <div className="container">
         <div className="site-footer__top">
           <div className="site-footer__brand">
-            <Link href="/" aria-label="Omlivion — home" className="site-footer__logo">
+            <Link href="/" aria-label="Omlivion - home" className="site-footer__logo">
               <Image
                 src="/assets/images/logo/omlivion-logo-light.svg"
                 alt="Omlivion"

@@ -9,6 +9,7 @@ import { AnimationCategory } from "@/lib/gsap/config";
 export interface WorkCardAnimationRefs {
   parallax: React.RefObject<HTMLDivElement | null>;
   container: React.RefObject<HTMLDivElement | null>;
+  hoverTrigger?: React.RefObject<HTMLDivElement | null>;
   skew: React.RefObject<HTMLDivElement | null>;
   image: React.RefObject<HTMLDivElement | null>;
   title: React.RefObject<HTMLDivElement | null>;
@@ -80,8 +81,9 @@ export function useWorkCardAnimation(
         }
       }
 
-      if (isInteractiveEnabled && refs.container.current && refs.skew.current && refs.image.current) {
-        applyCardHoverEffect(refs.container.current, refs.skew.current, refs.image.current);
+      const hoverTrigger = refs.hoverTrigger?.current ?? refs.container.current;
+      if (isInteractiveEnabled && hoverTrigger && refs.skew.current && refs.image.current) {
+        applyCardHoverEffect(hoverTrigger, refs.skew.current, refs.image.current);
       }
 
       if (isParallaxEnabled && options.parallax && refs.parallax.current) {

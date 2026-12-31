@@ -8,7 +8,7 @@ export const researchDiscoveryConfig: ServiceConfig = {
     description: "Every project is design-driven and strategy-led. We begin with research to create a stronger foundation for design."
   },
   content: {
-    mainContent: `Research and discovery is the phase where we build a genuine understanding of your brand, audience, and market before anything is designed. It is for businesses starting a new digital project, redesigning an existing site, or entering a market they do not fully understand yet — the kind of project where guessing would be expensive and getting it right depends on evidence. The problem it solves is wasted effort: design decisions made without research produce work that looks fine but misses the audience.
+    mainContent: `Research and discovery is the phase where we build a genuine understanding of your brand, audience, and market before anything is designed. It is for businesses starting a new digital project, redesigning an existing site, or entering a market they do not fully understand yet - the kind of project where guessing would be expensive and getting it right depends on evidence. The problem it solves is wasted effort: design decisions made without research produce work that looks fine but misses the audience.
 
 Our approach is design-driven and strategy-led, and it begins with this research phase. We immerse ourselves in your brand to understand your goals, then study your market, your audience, and your competitors to find the real opportunities. Everything we learn becomes the foundation the design is built on, so creative decisions are grounded rather than speculative.
 

@@ -29,7 +29,7 @@ export default function QuoteSection() {
           Why Omlivion
         </DaText>
         <DaText variant="bodyXl" color="white" className="pl-8 max-md:pl-0">
-          Big-agency polish. Down-the-street accessibility. You don’t need a Lagos agency budget to get a website that competes with the best. You need a team that understands your customers, cares about the details and picks up the phone when you call.
+          Big-agency polish, delivered through a close and collaborative partnership. We create thoughtful digital experiences that help ambitious businesses stand out. By understanding your customers, sweating the details, and staying involved from discovery through launch, we make excellent work feel clear and accessible.
         </DaText>
       </DaSectionContainer>
     </section>

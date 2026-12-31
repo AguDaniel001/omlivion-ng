@@ -32,7 +32,7 @@ export const HeroDecorations = ({
         className="absolute bottom-10 -right-10  2xl:right-5 max-md:bottom-20 max-md:left-0 max-md:h-[600px]"
       />
 
-      {/* Logo Text for Mobile — vertical strip along the right edge */}
+      {/* Logo Text for Mobile - vertical strip along the right edge */}
       <div className="absolute right-14 top-20 z-0 hidden max-md:block -translate-y-1/2 pointer-events-none opacity-3">
         <DaImage
           name="logotext"

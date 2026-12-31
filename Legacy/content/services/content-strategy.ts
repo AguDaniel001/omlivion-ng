@@ -8,7 +8,7 @@ export const contentStrategyConfig: ServiceConfig = {
     description: "Bring your marketing efforts together with a clear, practical content strategy."
   },
   content: {
-    mainContent: `Content strategy is the discipline of shaping the text, imagery, and video that tell people what your company is, what you offer, and why you exist — then organising it to drive engagement and conversion. It is for businesses whose websites are crowded, unclear, or unconvincing, and for teams that struggle to communicate the value of what they sell. The problem it solves is confusion: when visitors cannot quickly grasp what a business does, they leave — and often the content, not the design, is the reason.
+    mainContent: `Content strategy is the discipline of shaping the text, imagery, and video that tell people what your company is, what you offer, and why you exist - then organising it to drive engagement and conversion. It is for businesses whose websites are crowded, unclear, or unconvincing, and for teams that struggle to communicate the value of what they sell. The problem it solves is confusion: when visitors cannot quickly grasp what a business does, they leave - and often the content, not the design, is the reason.
 
 We bring content strategy into the design process from the very start rather than bolting it on at the end. We review your current website and the content within it to identify clearer ways to communicate your products, services, and purpose, then shape a content architecture around the path a buyer actually takes. Better product and brand storytelling follows directly from that structure.
 

@@ -71,7 +71,7 @@ export function ContactForm() {
         body: JSON.stringify(formData),
       });
     } catch {
-      // Network failure (offline, DNS, etc.) — handle gracefully, never throw.
+      // Network failure (offline, DNS, etc.) - handle gracefully, never throw.
       setStatus('error');
       setErrorMessage("Couldn't send your message. Please check your connection and try again.");
       return;

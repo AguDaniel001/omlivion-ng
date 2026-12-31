@@ -213,7 +213,7 @@ export const projects: Project[] = [
     name: "VorelPay",
     category: "Fintech · Digital payments",
     summary:
-      "A fast, trustworthy product website that makes a busy payments platform feel simple — and guides visitors towards becoming agents and app users.",
+      "A fast, trustworthy product website that makes a busy payments platform feel simple - and guides visitors towards becoming agents and app users.",
     services: [
       "Website Design",
       "UI/UX Design",
@@ -353,7 +353,7 @@ export const reasons: Reason[] = [
     number: "02",
     title: "Local insight. Global craft.",
     description:
-      "We understand the pace, trust signals and buying habits of the Nigerian market — and match them with design standards that compete anywhere.",
+      "We understand the pace, trust signals and buying habits of the Nigerian market - and match them with design standards that compete anywhere.",
   },
   {
     number: "03",
@@ -365,7 +365,7 @@ export const reasons: Reason[] = [
     number: "04",
     title: "A team you can reach",
     description:
-      "Based in Enugu, working across Nigeria. No layers of account managers — you speak directly with the people designing and building your project.",
+      "Based in Enugu, working across Nigeria. No layers of account managers - you speak directly with the people designing and building your project.",
   },
 ];
 
@@ -382,7 +382,7 @@ export const processSteps: Step[] = [
     number: "01",
     title: "Discover",
     description:
-      "We start with a relaxed conversation about your business, customers and goals — then look at what is working and where the opportunities are.",
+      "We start with a relaxed conversation about your business, customers and goals - then look at what is working and where the opportunities are.",
   },
   {
     number: "02",
@@ -394,7 +394,7 @@ export const processSteps: Step[] = [
     number: "03",
     title: "Design & Build",
     description:
-      "We design, write and develop your project in stages. You see real progress and give feedback along the way — no surprises at the end.",
+      "We design, write and develop your project in stages. You see real progress and give feedback along the way - no surprises at the end.",
   },
   {
     number: "04",
@@ -458,7 +458,7 @@ export const faqs: Faq[] = [
   {
     question: "How much does a website cost?",
     answer:
-      "Every business is different, so we give you a clear, itemised quote in Naira after a short discovery chat. Tell us your goals and budget, and we will recommend the right scope for you — no hidden charges.",
+      "Every business is different, so we give you a clear, itemised quote in Naira after a short discovery chat. Tell us your goals and budget, and we will recommend the right scope for you - no hidden charges.",
   },
   {
     question: "How long will my project take?",
@@ -468,12 +468,12 @@ export const faqs: Faq[] = [
   {
     question: "Do you only work with businesses in Enugu?",
     answer:
-      "Not at all. We are proudly based in Enugu and work with businesses across Nigeria — including Lagos, Abuja, Port Harcourt and beyond. Most of our process runs smoothly online and over WhatsApp.",
+      "Not at all. We are proudly based in Enugu and work with businesses across Nigeria - including Lagos, Abuja, Port Harcourt and beyond. Most of our process runs smoothly online and over WhatsApp.",
   },
   {
     question: "Can you handle my domain, hosting and email?",
     answer:
-      "Yes. We can help you choose and set up your domain, reliable hosting, business email and analytics — all registered in your name so you stay in control.",
+      "Yes. We can help you choose and set up your domain, reliable hosting, business email and analytics - all registered in your name so you stay in control.",
   },
   {
     question: "I already have a website. Can you improve it?",

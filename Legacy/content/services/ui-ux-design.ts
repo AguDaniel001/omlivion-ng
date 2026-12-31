@@ -8,7 +8,7 @@ export const uiUxDesignConfig: ServiceConfig = {
     description: "Our user-focused process makes every interaction clear, useful, intuitive, and aligned with your business goals."
   },
   content: {
-    mainContent: `UI/UX design is the discipline of making digital products feel obvious to use — interfaces that look refined, behave predictably, and move people toward the outcome your business needs. It is for product teams, startups, and companies whose software or website frustrates users with confusing flows, unclear navigation, or experiences that feel out of step with modern expectations. The problem it solves is drop-off: when people give up on a product because it is hard to understand, the interface is almost always the reason.
+    mainContent: `UI/UX design is the discipline of making digital products feel obvious to use - interfaces that look refined, behave predictably, and move people toward the outcome your business needs. It is for product teams, startups, and companies whose software or website frustrates users with confusing flows, unclear navigation, or experiences that feel out of step with modern expectations. The problem it solves is drop-off: when people give up on a product because it is hard to understand, the interface is almost always the reason.
 
 We begin with the user, not the screen. Our process starts with research into how your audience behaves and what they are trying to accomplish, then maps the full user journey to find friction points. We design smoother interactions around those findings, working through wireframes and interactive prototypes before committing to high-fidelity visual design. Clarity, accessibility, and consistency are treated as requirements rather than polish.
 

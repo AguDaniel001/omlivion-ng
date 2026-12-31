@@ -117,7 +117,7 @@ Source audit:
 
 ---
 
-# 4. Phase 1 — Technical SEO
+# 4. Phase 1 - Technical SEO
 
 ## 4.1 Sitemap
 
@@ -342,7 +342,7 @@ Web Design, Branding & Digital Services | Omlivion
 
 Web Design & Branding Portfolio | Omlivion
 
-About Omlivion — Digital Agency for Modern Brands
+About Omlivion - Digital Agency for Modern Brands
 
 Contact a Web Design & Branding Agency | Omlivion
 
@@ -526,7 +526,7 @@ The actual copy must remain natural. Never repeat exact phrases unnaturally just
 Use a reusable structure while preserving each page's individual content.
 
 ```text
-H1 — Clear service statement
+H1 - Clear service statement
 
 Short positioning paragraph
 
@@ -1601,7 +1601,7 @@ Do not try to do every task randomly.
 
 Execute in this order.
 
-## Priority 1 — Technical foundation
+## Priority 1 - Technical foundation
 
 ```text
 [ ] Fix sitemap
@@ -1615,7 +1615,7 @@ Execute in this order.
 [ ] Fix OG asset/documentation mismatch
 ```
 
-## Priority 2 — Commercial pages
+## Priority 2 - Commercial pages
 
 ```text
 [ ] Improve homepage search positioning
@@ -1630,7 +1630,7 @@ Execute in this order.
 [ ] Strengthen case-study content
 ```
 
-## Priority 3 — Internal architecture
+## Priority 3 - Internal architecture
 
 ```text
 [ ] Link services from homepage
@@ -1641,7 +1641,7 @@ Execute in this order.
 [ ] Eliminate orphan pages
 ```
 
-## Priority 4 — Content authority
+## Priority 4 - Content authority
 
 ```text
 [ ] Build B2B cluster
@@ -1653,7 +1653,7 @@ Execute in this order.
 [ ] Add first-hand examples
 ```
 
-## Priority 5 — Entity/local
+## Priority 5 - Entity/local
 
 ```text
 [ ] Normalize Omlivion identity
@@ -1663,7 +1663,7 @@ Execute in this order.
 [ ] Align organization data
 ```
 
-## Priority 6 — Performance
+## Priority 6 - Performance
 
 ```text
 [ ] Audit Core Web Vitals
@@ -1675,7 +1675,7 @@ Execute in this order.
 [ ] Review third-party scripts
 ```
 
-## Priority 7 — Authority
+## Priority 7 - Authority
 
 ```text
 [ ] Build legitimate industry relationships

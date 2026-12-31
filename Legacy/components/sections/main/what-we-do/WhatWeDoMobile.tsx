@@ -13,10 +13,10 @@ const WhatWeDoMobile: React.FC<WhatWeDoMobileProps> = ({ content }) => {
     <div className="md:hidden flex flex-col  py-20  max-md:!pb-5   w-full overflow-hidden">
         <div className="flex flex-col px-5">
             <DaText variant="headlineSm" className="mb-4">
-                Everything your business needs to look established — and win online.
+                Everything your business needs to look established - and win online.
             </DaText>
              <DaText variant="bodyMd">
-                From your first proper website to a full rebrand, we bring strategy, design and development together under one roof — so you don’t have to manage five different freelancers to get one result.
+                From your first proper website to a full rebrand, we bring strategy, design and development together under one roof - so you don’t have to manage five different freelancers to get one result.
             </DaText>
         </div>
         

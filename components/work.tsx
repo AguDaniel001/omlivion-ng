@@ -23,7 +23,7 @@ export default function Work() {
             eyebrow="Selected work"
             title={
               <span id="work-title">
-                Work that earns attention — and{" "}
+                Work that earns attention - and{" "}
                 <em className="serif-accent serif-accent--purple">action.</em>
               </span>
             }

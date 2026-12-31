@@ -8,9 +8,9 @@ export const corporateIdentityConfig: ServiceConfig = {
     description: "We create brand systems that set you apart and build trust with customers and stakeholders."
   },
   content: {
-    mainContent: `Corporate identity is the visual expression of your brand — the logo, identity system, guidelines, and collateral that shape how customers, partners, investors, and the public experience your company. It is for businesses that look interchangeable with their competitors, that have outgrown a logo designed years ago, or that are serious about being recognised and remembered. The problem it solves is invisibility: a weak or inconsistent identity makes a strong company look forgettable and hard to trust.
+    mainContent: `Corporate identity is the visual expression of your brand - the logo, identity system, guidelines, and collateral that shape how customers, partners, investors, and the public experience your company. It is for businesses that look interchangeable with their competitors, that have outgrown a logo designed years ago, or that are serious about being recognised and remembered. The problem it solves is invisibility: a weak or inconsistent identity makes a strong company look forgettable and hard to trust.
 
-We start with a kickoff and research phase to understand your business, your audience, and the market you operate in. We work as an extension of your team, developing a visual direction that aligns with your messaging and wider company vision. From relevant references and fresh ideas, we build a modern, distinctive, and ownable identity — one that can grow with the business rather than date quickly.
+We start with a kickoff and research phase to understand your business, your audience, and the market you operate in. We work as an extension of your team, developing a visual direction that aligns with your messaging and wider company vision. From relevant references and fresh ideas, we build a modern, distinctive, and ownable identity - one that can grow with the business rather than date quickly.
 
 The deliverables are the complete identity system: logo and identity design, clear brand guidelines that keep every future asset consistent, the business system, and supporting collateral across print and packaging. Every element is designed to build the same coherent impression wherever your brand appears.
 

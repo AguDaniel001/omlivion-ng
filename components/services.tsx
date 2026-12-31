@@ -35,14 +35,14 @@ export default function Services() {
             eyebrow="What we do"
             title={
               <span id="services-title">
-                Everything your business needs to look established — and{" "}
+                Everything your business needs to look established - and{" "}
                 <em className="serif-accent serif-accent--lime">win online.</em>
               </span>
             }
           />
           <p className="section-head__desc">
             From your first proper website to a full rebrand, we bring
-            strategy, design and development together under one roof — so you
+            strategy, design and development together under one roof - so you
             don’t have to manage five different freelancers to get one result.
           </p>
         </div>
@@ -86,7 +86,7 @@ export default function Services() {
             <p>
               Not sure which of these you need?{" "}
               <strong>Tell us your goal</strong> and we’ll recommend the right
-              mix — even if that means starting smaller.
+              mix - even if that means starting smaller.
             </p>
             <a
               href={whatsappUrl(

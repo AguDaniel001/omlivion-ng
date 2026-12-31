@@ -71,7 +71,7 @@ export const getStaticProps: GetStaticProps = async ({ params }) => {
     };
   }
 
-  // Normalise coverImage/author — trim trailing CR from Windows CRLF line endings in MDX frontmatter
+  // Normalise coverImage/author - trim trailing CR from Windows CRLF line endings in MDX frontmatter
   const normalise = (b: Blog) => ({
     ...b,
     coverImage: b.coverImage?.trim() ?? b.coverImage,

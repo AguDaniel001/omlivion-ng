@@ -39,19 +39,19 @@ export default function PrivacyPage() {
             <p>We only collect what we need to respond to you and do our work:</p>
             <ul>
               <li>
-                <strong>Details you give us</strong> — such as your name,
+                <strong>Details you give us</strong> - such as your name,
                 business name, email address, phone or WhatsApp number and the
                 details of your project when you fill in our contact form,
                 message us on WhatsApp, call or email us.
               </li>
               <li>
-                <strong>Technical information</strong> — such as your IP
+                <strong>Technical information</strong> - such as your IP
                 address, browser type, device type and pages visited, which our
                 hosting provider may record in standard server logs to keep the
                 site secure and working properly.
               </li>
               <li>
-                <strong>Project information</strong> — content, logins and
+                <strong>Project information</strong> - content, logins and
                 materials you share with us so we can design, build and support
                 your website or brand.
               </li>
@@ -99,8 +99,8 @@ export default function PrivacyPage() {
             <h2>5. Sharing and retention</h2>
             <p>
               We share personal information only with service providers who
-              help us run our business — such as hosting, domain registration,
-              email and project management providers — under appropriate
+              help us run our business - such as hosting, domain registration,
+              email and project management providers - under appropriate
               confidentiality and data protection terms. We may also disclose
               information where required by law or to protect our legal
               rights. We keep enquiry and project records only for as long as

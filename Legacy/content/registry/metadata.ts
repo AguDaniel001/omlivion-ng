@@ -47,7 +47,7 @@ export const METADATA_CONFIG = {
       canonicalPath: "/work",
     },
     about: {
-      title: "About Omlivion — Digital Agency for Modern Brands",
+      title: "About Omlivion - Digital Agency for Modern Brands",
       description: "Omlivion is a digital agency in Enugu, Nigeria designing and building modern websites, brands, and digital experiences for ambitious businesses.",
       keywords: "about omlivion, digital team, creative agency africa",
       canonicalPath: "/about",

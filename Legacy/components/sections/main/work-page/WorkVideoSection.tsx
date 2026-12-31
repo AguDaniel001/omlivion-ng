@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import { Section } from '@/components/layout';
 
 interface WorkVideoSectionProps {
-  videoSrc: string;
+  videoSrc?: string;
 }
 
 export default function WorkVideoSection({ videoSrc }: WorkVideoSectionProps) {
@@ -13,7 +13,7 @@ export default function WorkVideoSection({ videoSrc }: WorkVideoSectionProps) {
   return (
     <Section data-theme="light" padding="lg" container="none">
       <div className="w-full max-w-[1200px] mx-auto relative aspect-video overflow-hidden bg-gray-100">
-        {!loaded && (
+        {(!videoSrc || !loaded) && (
           <div aria-hidden="true" className="absolute inset-0 animate-pulse">
             <div className="w-full h-full bg-gray-200" />
             <div className="absolute inset-0 flex items-center justify-center">
@@ -31,16 +31,18 @@ export default function WorkVideoSection({ videoSrc }: WorkVideoSectionProps) {
             </div>
           </div>
         )}
-        <video
-          src={videoSrc}
-          className={`w-full h-full object-contain transition-opacity duration-500 ${loaded ? 'opacity-100' : 'opacity-0'}`}
-          autoPlay
-          loop
-          muted
-          playsInline
-          preload="auto"
-          onLoadedData={() => setLoaded(true)}
-        />
+        {videoSrc ? (
+          <video
+            src={videoSrc}
+            className={`w-full h-full object-contain transition-opacity duration-500 ${loaded ? 'opacity-100' : 'opacity-0'}`}
+            autoPlay
+            loop
+            muted
+            playsInline
+            preload="auto"
+            onLoadedData={() => setLoaded(true)}
+          />
+        ) : null}
       </div>
     </Section>
   );

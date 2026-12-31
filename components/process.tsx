@@ -17,7 +17,7 @@ export default function Process() {
             eyebrow="How we work"
             title={
               <span id="process-title">
-                A simple, transparent process — from{" "}
+                A simple, transparent process - from{" "}
                 <em className="serif-accent serif-accent--purple">first chat</em>{" "}
                 to launch.
               </span>

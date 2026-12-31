@@ -30,6 +30,7 @@ export default function WorkCard({
 }: WorkCardProps) {
   const parallaxRef = useRef<HTMLDivElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
+  const imageContainerRef = useRef<HTMLDivElement>(null);
   const skewRef = useRef<HTMLDivElement>(null);
   const imageRef = useRef<HTMLDivElement>(null);
   const textRef = useRef<HTMLDivElement>(null);
@@ -40,6 +41,7 @@ export default function WorkCard({
     {
       parallax: parallaxRef,
       container: containerRef,
+      hoverTrigger: imageContainerRef,
       skew: skewRef,
       image: imageRef,
       title: titleRef,
@@ -49,26 +51,28 @@ export default function WorkCard({
   );
 
   const cardContent = (
-    <div 
+    <div
       ref={containerRef}
-      className="group relative flex flex-col justify-end aspect-[4/5] md:aspect-[1/1] 2xl:aspect-[4/5] w-full cursor-pointer "
+      className="group relative flex w-full flex-col cursor-pointer"
     >
-      <div ref={skewRef} className="absolute inset-0 z-0 overflow-hidden pointer-events-none mr-5 ">
-        <div ref={imageRef} className="relative h-full w-full">
-          <DaImage
-            name={imageName}
-            alt={imageAlt}
-            fill
-            className="object-cover"
-            variant="card"
-            priority={priority}
-          />
+      <div ref={imageContainerRef} className="relative aspect-video w-full overflow-hidden">
+        <div ref={skewRef} className="absolute inset-0 z-0 overflow-hidden pointer-events-none mr-5 will-change-transform [transform-style:preserve-3d]">
+          <div ref={imageRef} className="relative h-full w-full p-[1px] will-change-transform [transform-style:preserve-3d]">
+            <DaImage
+              name={imageName}
+              alt={imageAlt}
+              fill
+              className="object-cover"
+              variant="card"
+              priority={priority}
+            />
+          </div>
         </div>
       </div>
 
-      <div 
-        ref={textRef} 
-        className=" mb-8 z-20 text-right flex-col items-end "
+      <div
+        ref={textRef}
+        className="mt-4 flex flex-col items-end text-right"
       >
         <div className="overflow-hidden ">
           <div ref={titleRef}>
@@ -89,7 +93,7 @@ export default function WorkCard({
   );
 
   return (
-    <div ref={parallaxRef} className="w-full max-w-[550px] md:max-w-[480px] 2xl:max-w-[550px] md:mx-auto 2xl:mx-0 max-md:!pr-3 ">
+    <div ref={parallaxRef} className="w-full max-w-[550px] md:max-w-[580px] 2xl:max-w-[700px] md:mx-auto 2xl:mx-0 max-md:!pr-3 ">
       {slug ? (
         <Link href={`/work/${slug}`}>
           {cardContent}

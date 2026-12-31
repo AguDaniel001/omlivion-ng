@@ -1,5 +1,5 @@
 ====================================================================
-OMLIVION — SEO META TAGS AUDIT
+OMLIVION - SEO META TAGS AUDIT
 Every page, its metadata source, and final rendered tags.
 ====================================================================
 
@@ -35,7 +35,7 @@ Every page also renders (via DaMetadata):
   theme-color #0f0f0f
 
 --------------------------------------------------------------------
-HOME  (/)   —  pages/index.page.tsx, pageKey="home"
+HOME  (/)   -  pages/index.page.tsx, pageKey="home"
 --------------------------------------------------------------------
 
 Source (registry):
@@ -53,7 +53,7 @@ Final rendered:
   canonical:   https://omlivion.com/
 
 --------------------------------------------------------------------
-SERVICES  (/services)   —  pages/services.page.tsx, pageKey="services"
+SERVICES  (/services)   -  pages/services.page.tsx, pageKey="services"
 --------------------------------------------------------------------
 
 Source (registry):
@@ -72,7 +72,7 @@ Final rendered:
   og:image:    /og-home.png (default fallback)
 
 --------------------------------------------------------------------
-WORK  (/work)   —  pages/work.page.tsx, pageKey="work"
+WORK  (/work)   -  pages/work.page.tsx, pageKey="work"
 --------------------------------------------------------------------
 
 Source (registry):
@@ -91,11 +91,11 @@ Final rendered:
   og:image:    /og-home.png (default fallback)
 
 --------------------------------------------------------------------
-ABOUT  (/about)   —  pages/about.page.tsx, pageKey="about"
+ABOUT  (/about)   -  pages/about.page.tsx, pageKey="about"
 --------------------------------------------------------------------
 
 Source (registry):
-  title:       About Omlivion — Digital Agency for Modern Brands
+  title:       About Omlivion - Digital Agency for Modern Brands
   description: Omlivion is a digital agency in Enugu, Nigeria designing
                and building modern websites, brands, and digital
                experiences for ambitious businesses.
@@ -104,12 +104,12 @@ Source (registry):
   useTemplate: false  (title self-contained, no template suffix)
 
 Final rendered:
-  <title>      About Omlivion — Digital Agency for Modern Brands
+  <title>      About Omlivion - Digital Agency for Modern Brands
   canonical:   https://omlivion.com/about
   og:image:    /og-home.png (default fallback)
 
 --------------------------------------------------------------------
-CONTACT  (/contact)   —  pages/contact.page.tsx, pageKey="contact"
+CONTACT  (/contact)   -  pages/contact.page.tsx, pageKey="contact"
 --------------------------------------------------------------------
 
 Source (registry):
@@ -128,7 +128,7 @@ Final rendered:
   og:image:    /og-home.png (default fallback)
 
 --------------------------------------------------------------------
-BLOG / INSIGHTS  (/blog)   —  pages/blog.page.tsx, pageKey="blog"
+BLOG / INSIGHTS  (/blog)   -  pages/blog.page.tsx, pageKey="blog"
 --------------------------------------------------------------------
 
 Source (registry):
@@ -147,7 +147,7 @@ Final rendered:
   og:image:    /og-home.png (default fallback)
 
 --------------------------------------------------------------------
-LEGAL  (/legal)   —  pages/legal.page.tsx, pageKey="legal"
+LEGAL  (/legal)   -  pages/legal.page.tsx, pageKey="legal"
 --------------------------------------------------------------------
 
 Source (registry):
@@ -168,7 +168,7 @@ Final rendered:
   NOTE: /legal is excluded from the sitemap (noindex).
 
 --------------------------------------------------------------------
-SERVICE PAGES  (/{slug})   —  pages/[slug].page.tsx, serviceKey=slug
+SERVICE PAGES  (/{slug})   -  pages/[slug].page.tsx, serviceKey=slug
 Sources: content/registry/metadata.ts (services) + content/services/*
 Titles use template; canonical falls back to current URL.
 --------------------------------------------------------------------
@@ -253,7 +253,7 @@ Titles use template; canonical falls back to current URL.
         Canonical = live URL. All 10 are included in /sitemap.xml.
 
 --------------------------------------------------------------------
-WORK DETAIL PAGES  (/work/{slug})   —  pages/work/[slug].page.tsx
+WORK DETAIL PAGES  (/work/{slug})   -  pages/work/[slug].page.tsx
 --------------------------------------------------------------------
 
 Title is generated at runtime:
@@ -264,30 +264,30 @@ Description = workData.hero.description
 Canonical   = https://omlivion.com/work/{slug}
 type        = article
 
-/wave-trade-academy — Wave Trade Academy Case Study | B2C, Web Design,
+/wave-trade-academy - Wave Trade Academy Case Study | B2C, Web Design,
   Trading Education
   description:  "An engaging educational platform for Wave Trade
                  Academy, a trading education company empowering
                  aspiring traders with professional knowledge."
 
-/bitana — Bitana Case Study | B2B, Web Design, Blockchain Technology
+/bitana - Bitana Case Study | B2B, Web Design, Blockchain Technology
   description:  "A forward-thinking corporate website for Bitana, a
                  blockchain technology company pioneering the future of
                  decentralized finance."
 
-/vorelpay — Vorelpay Case Study | B2B, Web Design, Fintech Company
+/vorelpay - Vorelpay Case Study | B2B, Web Design, Fintech Company
   description:  "A cutting-edge corporate platform built for Vorelpay,
                  a fintech company redefining digital payment
                  solutions."
 
-/luminess — Luminess Case Study | B2C, Web Design, Beauty & Lifestyle
+/luminess - Luminess Case Study | B2C, Web Design, Beauty & Lifestyle
   Brand
   description:  "A sophisticated corporate website designed for
                  Luminess, a premium beauty and lifestyle brand seeking
                  to elevate its digital presence."
 
 --------------------------------------------------------------------
-BLOG POST PAGES  (/blog/{slug})   —  pages/blog/[slug].page.tsx
+BLOG POST PAGES  (/blog/{slug})   -  pages/blog/[slug].page.tsx
 --------------------------------------------------------------------
 
 title       = blog.title        (template applied -> "... | Omlivion")
@@ -340,7 +340,7 @@ Article structured data: headline, datePublished, dateModified,
   category:     Web & Digital Design
 
 --------------------------------------------------------------------
-404 PAGE   —  app/not-found.tsx
+404 PAGE   -  app/not-found.tsx
 --------------------------------------------------------------------
 
   title:        404 - Page Not Found | Omlivion
@@ -371,7 +371,7 @@ BreadcrumbList (any path deeper than "/"):
   Home -> page segments (slugs split and capitalized)
 
 --------------------------------------------------------------------
-SITEMAP  (/sitemap.xml)   —  pages/sitemap.xml.page.tsx (dynamic, SSR)
+SITEMAP  (/sitemap.xml)   -  pages/sitemap.xml.page.tsx (dynamic, SSR)
 --------------------------------------------------------------------
 
 Generated server-side from configs. Entries:
@@ -394,7 +394,7 @@ Blog posts (all 4), with lastmod = post date.
 anywhere (Google deprecated); only <lastmod> on blog posts.
 
 --------------------------------------------------------------------
-ROBOTS.TXT  (/robots.txt)   —  public/robots.txt
+ROBOTS.TXT  (/robots.txt)   -  public/robots.txt
 --------------------------------------------------------------------
 
   User-agent: *

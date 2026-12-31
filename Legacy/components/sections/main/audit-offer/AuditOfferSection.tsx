@@ -18,7 +18,7 @@ export default function AuditOfferSection() {
           <DaText variant="bodyMd" color="secondary">
             We’ll review your website, Google Business Profile and social
             profiles, then share practical ways to improve your visibility and
-            build trust online — at no cost.
+            build trust online - at no cost.
           </DaText>
         </div>
         <DaButton href="/audit" variant="solid-black">

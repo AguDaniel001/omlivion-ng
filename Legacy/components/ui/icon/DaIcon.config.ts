@@ -2,7 +2,7 @@
  * DaIcon.config.ts
  * ─────────────────────────────────────────────────────────────
  * Static configuration for the DaIcon component.
- * No React imports — pure data.
+ * No React imports - pure data.
  * ─────────────────────────────────────────────────────────────
  */
 

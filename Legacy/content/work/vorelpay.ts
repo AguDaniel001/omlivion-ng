@@ -10,7 +10,7 @@ export const vorelpayConfig: WorkConfig = {
     roles: ["Build Trust & Credibility", "Simplify Complex Fintech Concepts", "Drive Enterprise Adoption"],
   },
   content: {
-    mainContent: `Vorelpay came to us with a vision to transform the way businesses handle digital transactions. Our challenge was to create a website that communicates trust, security, and innovation — the three pillars of the fintech industry — while maintaining a sleek, modern aesthetic.
+    mainContent: `Vorelpay came to us with a vision to transform the way businesses handle digital transactions. Our challenge was to create a website that communicates trust, security, and innovation - the three pillars of the fintech industry - while maintaining a sleek, modern aesthetic.
     
 We began with an extensive research phase, analyzing competitor platforms and identifying key opportunities to differentiate Vorelpay in a crowded market. Our design team developed a visual language that balances corporate professionalism with the dynamic energy of a tech startup.
 

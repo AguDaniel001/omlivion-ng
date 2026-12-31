@@ -75,7 +75,7 @@ export const PartnerSection: React.FC = () => {
                 Project-Based
               </DaText>
               <DaText variant="bodyMd" weight="light" leading="relaxed">
-                For one-time needs that call for a focused, agile approach—we work with your 
+                For one-time needs that call for a focused, agile approach-we work with your 
                 team around a clear brief, budget, scope, and timeline.
               </DaText>
             </Stack>
@@ -86,7 +86,7 @@ export const PartnerSection: React.FC = () => {
                 Agency of Record
               </DaText>
               <DaText variant="bodyMd" weight="light" leading="relaxed">
-                A strong fit for teams with ongoing design needs—we work alongside you 
+                A strong fit for teams with ongoing design needs-we work alongside you 
                 to deliver the creative work required to support your marketing and 
                 growth efforts.
               </DaText>

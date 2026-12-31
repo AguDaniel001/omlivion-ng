@@ -2,13 +2,13 @@ import * as React from "react"
 
 // ─── Enumerations ─────────────────────────────────────────────
 
-/** Visual variant — controls border/fill treatment. */
+/** Visual variant - controls border/fill treatment. */
 export type InputVariant = "outlined" | "filled" | "underline"
 
-/** Size variant — controls padding, height, and font size. */
+/** Size variant - controls padding, height, and font size. */
 export type InputSize = "sm" | "md" | "lg"
 
-/** Status state — controls border colour and helper text colour. */
+/** Status state - controls border colour and helper text colour. */
 export type InputStatus = "default" | "error" | "success" | "warning"
 
 
@@ -31,9 +31,9 @@ export type BaseDaInputProps = {
   warning?: string
 
   // ── Icon slots ─────────────────────────────────────────────
-  /** Leading icon — rendered inside the field, before the input. */
+  /** Leading icon - rendered inside the field, before the input. */
   prefixIcon?: React.ReactNode
-  /** Trailing icon — rendered inside the field, after the input. */
+  /** Trailing icon - rendered inside the field, after the input. */
   suffixIcon?: React.ReactNode
 
   // ── Visual configuration ───────────────────────────────────
@@ -45,7 +45,7 @@ export type BaseDaInputProps = {
   status?: InputStatus
 
   // ── Behaviour ──────────────────────────────────────────────
-  /** Puts the field into a loading state — shows a spinner in the suffix slot. */
+  /** Puts the field into a loading state - shows a spinner in the suffix slot. */
   loading?: boolean
 
   // ── Class overrides ────────────────────────────────────────

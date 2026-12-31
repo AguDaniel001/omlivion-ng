@@ -46,7 +46,7 @@ navigation (nav / footer / mobile)          →  /terms  or  /privacy
             section content (markdown)       →  MarkdownRenderer
 ```
 
-## Step 1 — Define the shared types
+## Step 1 - Define the shared types
 
 `src/components/section/main/legal/types.ts`
 
@@ -68,11 +68,11 @@ export interface DocumentConfig {
 
 Every legal document is a list of sections. Each section has a stable `id` (used for scroll-spy and anchor scrolling), a `title` shown in the sidebar, and a `content` string written in markdown.
 
-## Step 2 — Write the content as data files
+## Step 2 - Write the content as data files
 
 Each section of legal text lives in its own file under `terms_sections/` and `privacy_sections/`. Content is a template-literal markdown string, so you get bold, lists, headings, and links for free.
 
-Example — simple paragraph section (`terms_sections/intellectualProperty.data.ts`):
+Example - simple paragraph section (`terms_sections/intellectualProperty.data.ts`):
 
 ```ts
 import type { DocumentSection } from "../types";
@@ -87,7 +87,7 @@ All material and services available on the site, including those provided by its
 }
 ```
 
-Example — markdown with bold + lists (`terms_sections/unacceptableUse.ts`):
+Example - markdown with bold + lists (`terms_sections/unacceptableUse.ts`):
 
 ```ts
 import type { DocumentSection } from "../types";
@@ -108,7 +108,7 @@ You understand and agree that if fraudulent activity is associated with the oper
 }
 ```
 
-Example — multi-paragraph introduction (`privacy_sections/introduction.data.ts`):
+Example - multi-paragraph introduction (`privacy_sections/introduction.data.ts`):
 
 ```ts
 import type { DocumentSection } from "../types";
@@ -130,7 +130,7 @@ Upon accessing the Platform, specific information about you, such as your intern
 }
 ```
 
-Example — terms pages also use bold-led definition blocks (`terms_sections/definition.data.ts`):
+Example - terms pages also use bold-led definition blocks (`terms_sections/definition.data.ts`):
 
 ```ts
 import type { DocumentSection } from "../types";
@@ -179,7 +179,7 @@ export const definitions: DocumentSection = {
 }
 ```
 
-## Step 3 — Compose the document in config files
+## Step 3 - Compose the document in config files
 
 The config file imports each section and orders them. This is the single place to reorder/add/remove sections and update the metadata shown at the top of the document.
 
@@ -261,7 +261,7 @@ export const privacyConfig: DocumentConfig = {
 }
 ```
 
-## Step 4 — Markdown renderer
+## Step 4 - Markdown renderer
 
 `src/components/section/main/legal/MarkdownRenderer.tsx` renders the markdown with Tailwind-styled elements. Customizing here styles every legal page at once.
 
@@ -317,7 +317,7 @@ export function MarkdownRenderer({ content }: { content: string }) {
 
 Note: `react-markdown` and `remark-gfm` come from `package.json` dependencies so no extra install was needed.
 
-## Step 5 — The reusable layout (`DocumentSection`)
+## Step 5 - The reusable layout (`DocumentSection`)
 
 `src/components/section/main/legal/DocumentLayout.tsx` is the heart of the feature. It:
 
@@ -430,7 +430,7 @@ export function DocumentSection({ config }: Props) {
 }
 ```
 
-## Step 6 — Scroll-spy hook
+## Step 6 - Scroll-spy hook
 
 `src/hooks/useScrollSpy.ts` uses an `IntersectionObserver` so the sidebar highlights whichever section is currently in view.
 
@@ -464,7 +464,7 @@ export function useScrollSpy(ids: string[]) {
 }
 ```
 
-## Step 7 — Page components
+## Step 7 - Page components
 
 Each page composes a `PageHeader` (animated title) + the `DocumentSection` with its config.
 
@@ -510,7 +510,7 @@ export default function PrivacyPolicyPage() {
 }
 ```
 
-## Step 8 — Register the routes
+## Step 8 - Register the routes
 
 With TanStack Router's file-based routing you just create files in `src/routes/`. The route tree is auto-generated (the `@tanstack/router-plugin` Vite plugin regenerates `src/routeTree.gen.ts` on dev/build).
 
@@ -538,13 +538,13 @@ export const Route = createFileRoute('/privacy')({
 })
 ```
 
-## Step 9 — Add navigation links
+## Step 9 - Add navigation links
 
 The pages are reachable from three places: the desktop **Legal** dropdown menu, the **footer**, and the **mobile navbar**.
 
 ### Desktop navbar dropdown
 
-`src/components/section/navbar/menu/legal/legalMenuList.ts` — the legal links list:
+`src/components/section/navbar/menu/legal/legalMenuList.ts` - the legal links list:
 
 ```ts
 import {
@@ -698,7 +698,7 @@ export const mobileNavbarItems: MobileNavItem[] = [
 ]
 ```
 
-## Step 10 — Auto-generated route tree
+## Step 10 - Auto-generated route tree
 
 The router plugin generates `src/routeTree.gen.ts`. You should never edit this manually; it is regenerated from the files in `src/routes/`. Extract of the generated file showing the two legal routes:
 

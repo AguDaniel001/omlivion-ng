@@ -1,5 +1,6 @@
 import React from 'react';
-import { IMAGE_MAP, type DaImageName } from '@/components/ui/image/daImage.registry';
+import type { DaImageName } from '@/components/ui/image/daImage.registry';
+import { DaImage } from '@/components/ui/image/DaImage';
 
 interface WorkWideImageProps {
   imageName: DaImageName;
@@ -7,15 +8,13 @@ interface WorkWideImageProps {
 }
 
 export default function WorkWideImage({ imageName, alt }: WorkWideImageProps) {
-  const image = IMAGE_MAP[imageName];
-
   return (
     <div data-theme="light" className="w-full !p-0 overflow-hidden">
-      <img
-        src={image.src}
-        alt={alt ?? image.alt}
-        className="w-full h-auto"
-        loading="lazy"
+      <DaImage
+        name={imageName}
+        alt={alt}
+        variant="full"
+        className="block w-full h-auto"
       />
     </div>
   );

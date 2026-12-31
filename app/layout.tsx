@@ -11,7 +11,7 @@ import "./styles/legacy-hero-nav.css";
 import "./styles/chrome.css";
 
 const pageTitle =
-  "Omlivion — Web Design & Digital Agency in Enugu, Nigeria";
+  "Omlivion - Web Design & Digital Agency in Enugu, Nigeria";
 const pageDescription =
   "Omlivion is a Nigerian digital agency in Enugu delivering web design and development, business branding, Google visibility and AI search optimisation for businesses across Nigeria.";
 
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
         url: "/og-home.png",
         width: 1997,
         height: 1080,
-        alt: "Omlivion — Making businesses impossible to overlook",
+        alt: "Omlivion - Making businesses impossible to overlook",
       },
     ],
   },

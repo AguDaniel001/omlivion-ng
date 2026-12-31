@@ -9,7 +9,7 @@ description: Build and maintain a professional consolidated Legal page for a com
 
 Create a single, professional `/legal` page that consolidates the company's public legal information into one easy-to-navigate document.
 
-The page should feel like a normal part of the company's website—not like a generic legal-document template.
+The page should feel like a normal part of the company's website-not like a generic legal-document template.
 
 The implementation must work with:
 

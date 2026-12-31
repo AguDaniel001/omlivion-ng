@@ -95,7 +95,7 @@ export default function Contact() {
             <p className="contact__lead">
               Whether you need a brand-new website, a brand that finally feels
               like you or a campaign that brings in real enquiries, start here.
-              Tell us where you are and where you want to be — we’ll show you
+              Tell us where you are and where you want to be - we’ll show you
               the next step.
             </p>
 
@@ -280,7 +280,7 @@ export default function Contact() {
               {sentUrl ? (
                 <div className="contact-form__status" role="status" aria-live="polite">
                   <strong>WhatsApp is ready.</strong>
-                  We’ve opened a new tab with your message filled in — just press
+                  We’ve opened a new tab with your message filled in - just press
                   send. If it didn’t open,{" "}
                   <a href={sentUrl} target="_blank" rel="noopener noreferrer">
                     open WhatsApp here

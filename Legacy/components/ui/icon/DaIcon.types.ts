@@ -8,12 +8,12 @@
 // ─── Named sizes ──────────────────────────────────────────────
 
 /**
- * Named size scale — maps to pixel values in DaIcon.config.ts.
+ * Named size scale - maps to pixel values in DaIcon.config.ts.
  * Mirrors the design-system spacing rhythm.
  *
  *  xs  →  12px   (inline text badges, breadcrumbs)
- *  sm  →  14px   (compact UI chrome — small buttons, dense tables)
- *  md  →  16px   (default — form fields, nav items)
+ *  sm  →  14px   (compact UI chrome - small buttons, dense tables)
+ *  md  →  16px   (default - form fields, nav items)
  *  lg  →  20px   (card headers, section labels)
  *  xl  →  24px   (feature icons, empty states)
  *  2xl →  32px   (hero illustrations, large UI anchors)
@@ -47,7 +47,7 @@ export interface DaIconProps {
 
   /**
    * Raw colour value passed as the `color` prop to the icon.
-   * Prefer `className` with a CSS token class — use `color`
+   * Prefer `className` with a CSS token class - use `color`
    * only when a raw value is unavoidable (e.g. canvas / charts).
    */
   color?: string
@@ -59,7 +59,7 @@ export interface DaIconProps {
    * accompanying visible text (e.g. a standalone delete button).
    * When provided, aria-label is set and aria-hidden is omitted.
    *
-   * Omit (or leave undefined) for decorative icons — those next
+   * Omit (or leave undefined) for decorative icons - those next
    * to visible text labels. When omitted, aria-hidden="true" is
    * automatically applied.
    */

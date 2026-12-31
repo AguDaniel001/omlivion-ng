@@ -27,10 +27,10 @@ You are working under a strict daily token and API request quota. You must adher
 
 ## 1. What is GSAP?
 
-GSAP (GreenSock Animation Platform) is a JavaScript library for animating **anything on a webpage** — elements, CSS properties, SVG paths, scroll position, canvas, etc.
+GSAP (GreenSock Animation Platform) is a JavaScript library for animating **anything on a webpage** - elements, CSS properties, SVG paths, scroll position, canvas, etc.
 
-- It works with React/Next.js, but requires special handling because Next.js uses **server-side rendering (SSR)** — GSAP must only run in the browser.
-- Tailwind handles **static styles**. GSAP handles **motion** — they don't conflict; use Tailwind for layout/appearance, GSAP for movement.
+- It works with React/Next.js, but requires special handling because Next.js uses **server-side rendering (SSR)** - GSAP must only run in the browser.
+- Tailwind handles **static styles**. GSAP handles **motion** - they don't conflict; use Tailwind for layout/appearance, GSAP for movement.
 
 ---
 
@@ -42,7 +42,7 @@ npm install gsap
 
 For ScrollTrigger (scroll-based animations):
 ```bash
-# Already included in gsap package — just import it
+# Already included in gsap package - just import it
 ```
 
 ---
@@ -53,7 +53,7 @@ GSAP touches the DOM. Next.js renders on the server first where there is no DOM.
 
 ### The Golden Rule
 ```tsx
-"use client"; // Required in Next.js App Router — GSAP is client-only
+"use client"; // Required in Next.js App Router - GSAP is client-only
 
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
@@ -73,7 +73,7 @@ export default function MyComponent() {
 ### useEffect vs useLayoutEffect
 | Hook | Use When |
 |------|----------|
-| `useEffect` | Most animations — fires after paint |
+| `useEffect` | Most animations - fires after paint |
 | `useLayoutEffect` | Animations that must run before the user sees the initial render (prevents flicker) |
 
 > **AI intent signal:** If the user says "it flickers before animating" → switch to `useLayoutEffect`.
@@ -82,7 +82,7 @@ export default function MyComponent() {
 
 ## 4. Core GSAP Methods
 
-### `gsap.to()` — Animate TO a state
+### `gsap.to()` - Animate TO a state
 > Plain language: "Move it from where it is NOW to here."
 
 ```tsx
@@ -94,7 +94,7 @@ gsap.to(".box", {
 });
 ```
 
-### `gsap.from()` — Animate FROM a state
+### `gsap.from()` - Animate FROM a state
 > Plain language: "Start it looking like THIS, then animate to its natural/normal state."
 
 ```tsx
@@ -105,8 +105,8 @@ gsap.from(".box", {
 });
 ```
 
-### `gsap.fromTo()` — Define both start and end
-> Plain language: "I want full control — start HERE, end THERE."
+### `gsap.fromTo()` - Define both start and end
+> Plain language: "I want full control - start HERE, end THERE."
 
 ```tsx
 gsap.fromTo(
@@ -116,7 +116,7 @@ gsap.fromTo(
 );
 ```
 
-### `gsap.set()` — Instant, no animation
+### `gsap.set()` - Instant, no animation
 > Plain language: "Just put it there immediately, no animation."
 
 ```tsx
@@ -200,7 +200,7 @@ gsap.to(el(".card"), { x: 100 }); // only targets .card inside containerRef
 
 ---
 
-## 7. Easing — The "Feel" of Motion
+## 7. Easing - The "Feel" of Motion
 
 > Plain language → ease mapping for AI:
 
@@ -227,7 +227,7 @@ Visualize all eases: https://gsap.com/docs/v3/Eases
 
 ---
 
-## 8. Timelines — Sequencing Multiple Animations
+## 8. Timelines - Sequencing Multiple Animations
 
 > Plain language: "I want things to happen one after another" or "play these in order."
 
@@ -267,7 +267,7 @@ tl.play("content");
 
 ---
 
-## 9. ScrollTrigger — Animate on Scroll
+## 9. ScrollTrigger - Animate on Scroll
 
 > Plain language: "animate when the user scrolls to it", "reveal on scroll", "pin while scrolling", "parallax effect."
 
@@ -303,7 +303,7 @@ Format: `"[element edge] [viewport edge]"`
 - `"top center"` = when top of trigger hits the center
 - `"bottom top"` = when bottom of trigger reaches the top of viewport
 
-### `toggleActions` — What happens on scroll events
+### `toggleActions` - What happens on scroll events
 Format: `"onEnter onLeave onEnterBack onLeaveBack"`
 ```
 "play none none none"     → play once, never reverse
@@ -316,7 +316,7 @@ Format: `"onEnter onLeave onEnterBack onLeaveBack"`
 > - "animate in AND out as I scroll" → `"play reverse play reverse"`
 > - "restart every time I scroll past it" → `"restart none none none"`
 
-### Scrub — Tie animation to scroll position
+### Scrub - Tie animation to scroll position
 ```tsx
 scrollTrigger: {
   trigger: ".hero",
@@ -329,7 +329,7 @@ scrollTrigger: {
 
 > Plain language: "scrub" = the animation moves exactly as you scroll, like dragging it.
 
-### Pin — Stick an element while scrolling
+### Pin - Stick an element while scrolling
 ```tsx
 scrollTrigger: {
   trigger: ".section",
@@ -357,7 +357,7 @@ gsap.to(".bg-image", {
 
 ---
 
-## 10. Stagger — Animating Groups
+## 10. Stagger - Animating Groups
 
 > Plain language: "animate each one after the other", "cascade", "wave effect."
 
@@ -376,7 +376,7 @@ gsap.from(".grid-item", {
   stagger: {
     amount: 1,          // total time for all staggers
     from: "center",     // start from center ("start", "end", "center", "edges", "random", index number)
-    grid: "auto",       // for grid layouts — staggers in 2D
+    grid: "auto",       // for grid layouts - staggers in 2D
     ease: "power2.inOut",
   },
 });
@@ -465,7 +465,7 @@ Wrap your `layout.tsx` children with it:
 
 ---
 
-## 13. Cleanup — Preventing Memory Leaks
+## 13. Cleanup - Preventing Memory Leaks
 
 > In React, always clean up GSAP animations and ScrollTriggers when a component unmounts.
 
@@ -489,7 +489,7 @@ useEffect(() => {
 }, []);
 ```
 
-> **Best practice:** Always use `gsap.context()` in React — it scopes and auto-cleans all animations.
+> **Best practice:** Always use `gsap.context()` in React - it scopes and auto-cleans all animations.
 
 ### Full Pattern with gsap.context
 ```tsx
@@ -552,10 +552,10 @@ Tailwind classes like `opacity-0`, `translate-x-4` set inline styles on elements
 **Rule:** Don't use Tailwind transition/animation classes on elements GSAP is controlling. Let GSAP own the motion.
 
 ```tsx
-// ❌ Bad — Tailwind transition conflicts with GSAP
+// ❌ Bad - Tailwind transition conflicts with GSAP
 <div className="transition-all duration-300 opacity-0" ref={ref} />
 
-// ✅ Good — GSAP controls motion, Tailwind controls appearance
+// ✅ Good - GSAP controls motion, Tailwind controls appearance
 <div className="bg-blue-500 rounded-xl p-4" ref={ref} />
 ```
 
@@ -612,16 +612,16 @@ All free plugins are included in the `gsap` npm package.
 
 ## 17. Best Practices Summary
 
-1. **Always use `"use client"`** — GSAP is browser-only, not server-renderable.
-2. **Always run GSAP in `useEffect` or `useLayoutEffect`** — never at module level.
-3. **Always clean up with `gsap.context().revert()`** — prevents memory leaks.
-4. **Use `useRef` to target DOM elements** — not `document.querySelector` in React.
-5. **Register plugins once** — at the top of the file or in a shared `gsap-config.ts`.
+1. **Always use `"use client"`** - GSAP is browser-only, not server-renderable.
+2. **Always run GSAP in `useEffect` or `useLayoutEffect`** - never at module level.
+3. **Always clean up with `gsap.context().revert()`** - prevents memory leaks.
+4. **Use `useRef` to target DOM elements** - not `document.querySelector` in React.
+5. **Register plugins once** - at the top of the file or in a shared `gsap-config.ts`.
 6. **Don't mix Tailwind transitions with GSAP** on the same element.
-7. **Use timelines for sequences** — not multiple `gsap.to()` calls with manual delays.
-8. **Use `gsap.set()` for instant initial states** — not CSS/Tailwind hidden classes.
+7. **Use timelines for sequences** - not multiple `gsap.to()` calls with manual delays.
+8. **Use `gsap.set()` for instant initial states** - not CSS/Tailwind hidden classes.
 9. **For scroll animations, always kill ScrollTriggers on unmount** via `ctx.revert()`.
-10. **Test on mobile** — `ScrollTrigger` behaves differently with touch scrolling.
+10. **Test on mobile** - `ScrollTrigger` behaves differently with touch scrolling.
 
 ---
 
